@@ -1,0 +1,212 @@
+# Review a Grok news pull request with the validator and renderer already on main.
+# pull_request_target keeps this file and those scripts off the pull request branch.
+# Do not mark "Approve and squash merge" as a required check. That job is the merge.
+name: Review Grok news edition
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: review-grok-news-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate edition
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      validated: ${{ steps.check.outputs.validated }}
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Validate edition from main
+        id: check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          EXPECTED_AUTHOR: ${{ vars.GROK_NEWS_AUTHOR }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          DRAFT: ${{ github.event.pull_request.draft }}
+        run: |
+          set -euo pipefail
+          python3 -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else "Python 3.11+ required")'
+
+          head_now="$(git rev-parse HEAD)"
+          if [ "$head_now" != "$BASE_SHA" ]; then
+            echo "Refusing to run: checkout is ${head_now}, not the trusted base commit."
+            exit 1
+          fi
+
+          # Site pull requests stay on the normal review path. Any grok-news
+          # branch is handed to check_edition.py, which accepts only YYYY-MM-DD.
+          if [[ "$HEAD_REF" != grok-news/* ]]; then
+            {
+              echo "## Review Grok news edition"
+              echo "\`${HEAD_REF}\` is not a grok-news branch."
+              echo "Automatic review does not apply. Nothing was approved or merged."
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::notice::This pull request is not a grok-news branch. Automatic edition review does not apply."
+            echo "validated=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if ! [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Refusing a pull request head that is not a commit SHA."
+            exit 1
+          fi
+          if ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "Refusing a non-numeric pull request number."
+            exit 1
+          fi
+
+          # Fetch the proposed commit as a Git object. Do not check it out.
+          git fetch --no-tags origin "pull/${PR_NUMBER}/head"
+          fetched="$(git rev-parse FETCH_HEAD)"
+          if [ "$fetched" != "$HEAD_SHA" ]; then
+            echo "Pull request head moved after this run was queued (event ${HEAD_SHA}, ref now ${fetched})."
+            exit 1
+          fi
+          git cat-file -e "${HEAD_SHA}^{commit}"
+
+          git config --unset-all --local http.https://github.com/.extraheader || true
+          git config --unset-all --local http.extraheader || true
+          git remote set-url origin "https://github.com/${REPO}.git"
+
+          {
+            echo "## Review Grok news edition"
+            echo "Validating \`${HEAD_SHA}\` on \`${HEAD_REF}\` with the scripts on main (\`${BASE_SHA}\`)."
+            if [ -z "$EXPECTED_AUTHOR" ]; then
+              echo "GROK_NEWS_AUTHOR is unset. Automatic approval and squash merge stay disabled."
+              echo "Validation still runs. Set the Actions variable to the exact GitHub login of the news PR author, including \`[bot]\` when that is shown, with no @."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          # Compares Git objects, materializes only the bounded JSON, then renders
+          # with publish.py imported from this main checkout.
+          python3 automation/news/check_edition.py "$HEAD_SHA" "$HEAD_REF"
+          echo "validated=true" >> "$GITHUB_OUTPUT"
+
+          {
+            echo "Validation passed."
+            if [ -z "$EXPECTED_AUTHOR" ]; then
+              echo "Not approving or merging, because GROK_NEWS_AUTHOR is unset."
+            elif [ "$AUTHOR" != "$EXPECTED_AUTHOR" ]; then
+              echo "Not approving or merging: PR author \`${AUTHOR}\` does not match GROK_NEWS_AUTHOR."
+            elif [ "$HEAD_REPO" != "$REPO" ]; then
+              echo "Not approving or merging: the head branch is not in this repository."
+            elif [ "$BASE_REF" != "main" ]; then
+              echo "Not approving or merging: the pull request does not target main."
+            elif [ "$DRAFT" = "true" ]; then
+              echo "Not approving or merging: the pull request is still a draft."
+            else
+              echo "Author, repository, and branch match. The merge job may approve this SHA and squash-merge it."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Report when automatic approval is disabled
+        if: always() && steps.check.outcome == 'failure'
+        env:
+          EXPECTED_AUTHOR: ${{ vars.GROK_NEWS_AUTHOR }}
+        run: |
+          set -euo pipefail
+          if [ -z "$EXPECTED_AUTHOR" ]; then
+            echo "::notice title=Automatic approval disabled::GROK_NEWS_AUTHOR is unset. Validation ran from main and did not pass. This workflow will not approve or merge."
+          else
+            echo "::notice title=Edition was not approved::Validation did not pass, so this workflow will not approve or merge."
+          fi
+
+      - name: Report unset author after a passing check
+        if: success() && steps.check.outputs.validated == 'true'
+        env:
+          EXPECTED_AUTHOR: ${{ vars.GROK_NEWS_AUTHOR }}
+        run: |
+          set -euo pipefail
+          if [ -z "$EXPECTED_AUTHOR" ]; then
+            echo "::notice title=Automatic approval disabled::GROK_NEWS_AUTHOR is unset. Validation passed. This workflow will not approve or merge until that Actions variable is set to the exact GitHub login of the PR author."
+          fi
+
+  merge:
+    name: Approve and squash merge
+    needs: validate
+    if: >-
+      success()
+      && needs.validate.outputs.validated == 'true'
+      && github.event.pull_request.base.ref == 'main'
+      && github.event.pull_request.draft == false
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && vars.GROK_NEWS_AUTHOR != ''
+      && github.event.pull_request.user.login == vars.GROK_NEWS_AUTHOR
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - name: Approve pinned commit and squash merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_AUTHOR: ${{ vars.GROK_NEWS_AUTHOR }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRAFT: ${{ github.event.pull_request.draft }}
+        run: |
+          set -euo pipefail
+          if [ -z "$EXPECTED_AUTHOR" ]; then
+            echo "GROK_NEWS_AUTHOR is unset. Refusing to approve or merge."
+            exit 1
+          fi
+          if [ "$AUTHOR" != "$EXPECTED_AUTHOR" ]; then
+            echo "Author does not match GROK_NEWS_AUTHOR. Refusing to approve or merge."
+            exit 1
+          fi
+          if [ "$HEAD_REPO" != "$REPO" ] || [ "$BASE_REF" != "main" ] || [ "$DRAFT" = "true" ]; then
+            echo "Pull request is not an open, non-draft, same-repository request into main."
+            exit 1
+          fi
+          if ! [[ "$HEAD_REF" =~ ^grok-news/[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Refusing branch that is not grok-news/YYYY-MM-DD."
+            exit 1
+          fi
+          if ! [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] || ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "Refusing malformed pull request coordinates."
+            exit 1
+          fi
+
+          gh api --method POST "repos/${REPO}/pulls/${PR_NUMBER}/reviews" \
+            -f commit_id="$HEAD_SHA" \
+            -f event=APPROVE \
+            -f body="Validated ${HEAD_SHA} with the news checker and renderer on main. Approving only this commit."
+
+          merged="$(gh api --method PUT "repos/${REPO}/pulls/${PR_NUMBER}/merge" \
+            -f merge_method=squash \
+            -f sha="$HEAD_SHA" \
+            --jq .merged)"
+          if [ "$merged" != "true" ]; then
+            echo "Squash merge of ${HEAD_SHA} did not complete."
+            exit 1
+          fi
+
+          gh api --method POST "repos/${REPO}/actions/workflows/deploy-horizon-pages.yml/dispatches" \
+            -f ref=main
+          echo "Squash-merged ${HEAD_SHA} and dispatched Deploy Horizon Pages on main."

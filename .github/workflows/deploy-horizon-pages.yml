@@ -1,0 +1,54 @@
+# Build the static site from main and publish it. Generated HTML stays in the
+# Pages artifact; this workflow does not commit index.html or news pages.
+name: Deploy Horizon Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+
+      - name: Render news pages
+        run: |
+          set -euo pipefail
+          python3 -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else "Python 3.11+ required")'
+          python3 -c 'from pathlib import Path; text=Path("CNAME").read_text().strip(); assert text=="horizoncapitalgroup.ca", text'
+          python3 automation/news/publish.py
+          python3 -c 'from pathlib import Path; text=Path("CNAME").read_text().strip(); assert text=="horizoncapitalgroup.ca", text'
+          test -f index.html
+          test -f news.html
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
