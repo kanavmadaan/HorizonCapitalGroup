@@ -1,0 +1,47 @@
+[
+  {
+    "date": "2026-11-27",
+    "category": "Finance",
+    "headline": "Canada posts a second consecutive current account surplus",
+    "summary": "Canada recorded a $4.5 billion current account surplus in the third quarter, down from $6.1 billion in the second. Wider deficits in services and investment income accounted for part of the decline.",
+    "context": "The current account captures more than merchandise trade. Income from investments and cross-border services also affect the balance.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Finance",
+    "headline": "Canadian business openings climbed in August",
+    "summary": "Statistics Canada counted 49,984 opening businesses in August, up from 46,470 in July. Closures eased to 46,298 from 46,698.",
+    "context": "The seasonally adjusted series gives owners a monthly view of business turnover across Canada.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310027001"
+  },
+  {
+    "date": "2026-11-19",
+    "category": "Real estate",
+    "headline": "Ontario multi-unit construction gains as single-family spending falls",
+    "summary": "Ontario investment in multi-unit residential construction rose by $152.4 million in September. Spending on single-family construction in the province fell by $76.7 million over the same month.",
+    "context": "For owners following Ontario construction activity, a breakdown by building type shows where spending moved within the residential market.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261119/dq261119b-eng.htm"
+  },
+  {
+    "date": "2026-11-18",
+    "category": "Real estate",
+    "headline": "Ontario’s new home price index edges lower in October",
+    "summary": "Statistics Canada reported a 0.1% monthly decline in Ontario’s New Housing Price Index for October 2026.",
+    "context": "The index tracks prices for newly built homes. Resale transactions are measured separately.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261118/dq261118d-eng.htm"
+  },
+  {
+    "date": "2026-11-17",
+    "category": "Real estate",
+    "headline": "October housing starts rose as the year-to-date total trailed 2025",
+    "summary": "CMHC recorded 21,059 October housing starts in Canadian centres of at least 10,000 people, up 6% year over year. The January–October total was still 3% lower than a year earlier.",
+    "context": "The monthly count and the year-to-date count give different views of the pace of construction.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-october-2026"
+  }
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121e2c">
+  <title>Real Estate &amp; Financial News | Horizon Capital Group</title>
+  <meta name="description" content="Canadian real estate and financial news for Ontario investors and business owners. Read concise briefs with dates and links to the original releases.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Horizon Capital Group">
+  <meta property="og:title" content="Real Estate &amp; Financial News | Horizon Capital Group">
+  <meta property="og:description" content="Canadian real estate and financial news for Ontario investors and business owners. Read concise briefs with dates and links to the original releases.">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html" aria-label="Horizon Capital Group home">
+        <img class="brand-mark" src="assets/dark-symbol.webp" height="28" width="51" alt="">
+        <img class="brand-name" src="assets/dark-wordmark.webp" height="25" width="119" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false"><span>Menu</span><i aria-hidden="true"></i></button>
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a href="our-vision.html">Our vision</a>
+        <a href="investors.html">For investors</a>
+        <a href="owners.html">For owners</a>
+        <a href="perspectives.html">Perspectives</a>
+        <a href="news.html" aria-current="page">News</a>
+        <a class="button button-header" href="#contact">Let’s connect</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="section reading-hero news-hero" aria-labelledby="news-title">
+      <div class="container">
+        <h1 id="news-title">Market <em>news.</em></h1>
+        <p>Real estate and finance across Canada, with an eye on what matters to Ontario business owners and private investors.</p>
+      </div>
+    </section>
+    <section class="section news-section" aria-labelledby="edition-title">
+      <div class="container">
+        <h2 id="edition-title">{{EDITION}}</h2>
+        <p class="news-note">Canadian real estate and finance, with links to the reporting behind each brief. Dates show when the source was published.</p>
+        {{CARDS}}
+        <nav class="news-paging" aria-label="News archive pages">{{PAGING}}</nav>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner" data-reveal>
+        <div>
+          <p class="eyebrow"><span></span> Contact</p>
+          <h2 id="contact-title">Let’s talk about <em>what you’re building.</em></h2>
+          <p>Tell us where you are today and what you want to own, grow or pass on.</p>
+        </div>
+        <a class="button button-gold" href="https://calendly.com/horizoncapitalgroup-info/catchup-call">Book a call with Horizon</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" aria-label="Horizon Capital Group home">
+        <img src="assets/light-logo.webp" width="147" height="66" alt="Horizon Capital Group">
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="our-vision.html">Our vision</a>
+        <a href="investors.html">For investors</a>
+        <a href="owners.html">For owners</a>
+        <a href="perspectives.html">Perspectives</a>
+        <a href="news.html">News</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <small>© 2026 Horizon Capital Group</small>
+    </div>
+  </footer>
+</body>
+</html>
