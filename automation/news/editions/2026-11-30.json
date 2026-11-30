@@ -1,0 +1,52 @@
+[
+  {
+    "date": "2026-11-30",
+    "category": "Finance",
+    "headline": "Canada's real GDP rose 0.5% in the third quarter on construction and household spending",
+    "summary": "Statistics Canada said real gross domestic product rose 0.5% in the third quarter of 2026, led by investment in non-residential and residential structures and household spending. Second-quarter growth was revised up to 1.0% from 0.8%. Government investment in non-residential buildings rose 7.9%, mainly in Ontario and Quebec.",
+    "context": "Investment in residential structures rose 2.5%, led by a 4.5% rise in renovations, a signal Ontario builders, trades and property owners can use to gauge construction demand.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+    "evidence": "led by higher final domestic demand, primarily investment in non-residential and residential structures and household spending"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Real estate",
+    "headline": "Plaza Retail REIT agrees to $1.3 billion takeover by an Axia Real Assets affiliate",
+    "summary": "Plaza Retail REIT, which owns and develops retail properties in Ontario, Quebec and Atlantic Canada, said on Monday it will be acquired for $1.3 billion. Unitholders would receive $5.42 cash per unit, a 16.1% premium to the July 6 close. The deal needs a two-thirds unitholder vote, court approval and Competition Act clearance.",
+    "context": "A take-private deal for a listed retail landlord with Ontario holdings gives owners and investors a fresh reference point for retail property values. Closing is expected in the first half of 2027.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/30/plaza-retail-reit-agrees-to-13b-takeover-by-axia-real-assets/",
+    "evidence": "said on Monday it would be acquired by an affiliate of Axia Real Assets for $1.3 billion"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Real estate",
+    "headline": "Toronto-area power-of-sale listings reach 1,586 this year, 20% above all of 2025",
+    "summary": "A Valery Real Estate analysis of TRREB listings up to Nov. 22 found 1,586 power-of-sale listings in the Toronto area this year, 20% more than in all of 2025 and the highest since comparable data began in 2010. Separate TD data showed 0.34% of Ontario homeowners were behind on mortgage payments as of August.",
+    "context": "Forced sales add supply across Toronto, Peel, York, Durham and Halton. Ontario buyers, lenders and landlords may want to track how this distressed inventory affects local listings and negotiations.",
+    "source": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/personal-finance/article-power-of-sale-listings-on-rise-in-toronto-area/",
+    "evidence": "found there have been 1,586 power-of-sale listings, in which a bank or lender forces the sale"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "Finance",
+    "headline": "Big Six banks report fourth-quarter results this week with 2027 outlooks in focus",
+    "summary": "Scotiabank and BMO report on Wednesday, followed by RBC, TD and CIBC on Thursday and National Bank on Friday. Analysts quoted by The Canadian Press expect weaker capital markets results, with one National Bank analyst forecasting a 16% sequential decline in that business before taxes and provisions.",
+    "context": "Bank guidance on credit losses, loan growth and margins for 2027 can signal how readily lenders will extend mortgages and business credit to Ontario borrowers.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/news/canada/2026/11/29/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/",
+    "evidence": "Scotiabank and BMO will kick off bank earnings on Wednesday, followed by RBC, TD and CIBC on Thursday"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "Finance",
+    "headline": "Peel, Halton, Durham and York leaders seek $1.4 billion more from Queen's Park",
+    "summary": "More than 60 municipal, business and non-profit representatives from the four regions planned to visit Queen's Park on Monday for a 905 Day advocacy push. They want a $1.4 billion boost, saying the 905 gets 36% less provincial money for services per person, and are asking for new investment in the 2027 provincial budget.",
+    "context": "The Brampton Board of Trade says main street businesses are bearing the strain on municipal budgets. Funding decisions could shape local taxes, housing supply and services in fast-growing 905 communities.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/905-area-leaders-ask-queen-s-park-for-1-4b-to-boost-struggling-services-9.7439863",
+    "evidence": "calling for a $1.4-billion boost for the regions"
+  }
+]
