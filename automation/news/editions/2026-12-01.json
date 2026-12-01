@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-01",
+    "category": "Real estate",
+    "headline": "Ontario plans to pause property tax exemption for new affordable housing in 2027",
+    "summary": "A proposed change to Ontario's Assessment Act in budget Bill 143 would end the municipal property tax exemption for new affordable housing projects in the 2027 tax year. Hamilton providers say costs of about $200 to $250 per unit monthly could leave a 50-unit building $150,000 short each year.",
+    "context": "Developers, lenders and partners in Ontario affordable and mixed-income projects may need to revisit operating budgets while the province consults on the pause.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/hamilton/affordable-housing-tax-exemption-9.7442188",
+    "evidence": "would end an existing exemption to municipal property tax on new affordable housing projects in the 2027 tax year"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Real estate",
+    "headline": "Western researchers find many pandemic-era Ontario buyers would lose their equity by selling now",
+    "summary": "Researchers at Western's Centre for Urban Policy modelled 2,502 home transactions and found that in about 60 per cent of scenarios, selling today would consume the owner's existing equity once lower prices, higher mortgage rates, penalties and fees are counted. Most mortgages now sit in the 4.5 to five per cent range.",
+    "context": "Owners who bought from 2020 to 2022 may face tighter choices on selling or renewing, which can shape resale supply, power of sale activity and lender talks across Ontario.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/london/stuck-in-place-higher-mortgage-rates-lower-prices-leave-some-homeowners-unable-to-move-9.7442308",
+    "evidence": "they found that in about 60 per cent of the scenarios, selling would consume the homeowner's existing equity"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Finance",
+    "headline": "Ontario proposes a $160 per megawatt hour power rate for large data centres",
+    "summary": "Ontario introduced the Strengthening Sovereignty and Affordability Act, 2026, on Monday. If passed, data centres using over one megawatt would pay $160 per megawatt hour, applied retroactively to existing sites, plus two surcharges for new generation and transmission. The province also released an AI industrial strategy.",
+    "context": "Owners weighing industrial land, data centre leases or power-intensive operations in Ontario may want to track the bill, the surcharges still being set and local moratoriums in Oakville and Mississauga.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927",
+    "evidence": "the companies will have to pay $160 per megawatt hour, lecce said"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "Finance",
+    "headline": "Kirin completes $2.5 billion purchase of Toronto-based vitamin maker Jamieson Wellness",
+    "summary": "Tokyo-based Kirin Holdings has closed its $2.5 billion acquisition of Jamieson Wellness through a court-approved process. The company, founded in 1922, has headquarters in Toronto, its main manufacturing hub in Windsor and about 1,000 Canadian employees, including about 750 in Windsor.",
+    "context": "The deal shows a foreign strategic buyer paying for Ontario manufacturing capacity and regulatory know-how, a pattern owners of established Ontario producers may watch when weighing succession options.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/windsor/canadian-vitamins-supplements-jamieson-windsor-wellness-japan-kirin-9.7442017",
+    "evidence": "the sale of canadian company jamieson wellness has officially gone through to tokyo-based kirin holdings"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Finance",
+    "headline": "Ottawa says Stellantis could owe $831 million if its Brampton assembly plant sale proceeds",
+    "summary": "Industry Minister Mélanie Joly says the federal government would seek $831 million from Stellantis if it sells its Brampton plant, leaving about 2,000 workers without jobs. A CBC Windsor analysis found most of that sum is likely tied to Windsor facilities. Stellantis says it received $24 million for Brampton's retooling.",
+    "context": "Auto suppliers, landlords and lenders tied to the Brampton and Windsor plants may want to follow how the dispute affects jobs, repayments and future government support for Ontario manufacturing.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/windsor/stellantis-government-funding-brampton-windsor-owe-millions-9.7442300",
+    "evidence": "either they protect the jobs or we'll sue them. we'll get our money back, $831 million"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Finance",
+    "headline": "Deloitte says removing interprovincial trade barriers could lift Canada's real GDP 2.4% by 2040",
+    "summary": "A Deloitte report says removing internal trade barriers could raise Canada's real GDP by 2.4 per cent by 2040 and create about 133,000 additional jobs annually. It found barriers act like a 26 per cent tariff in electricity and 14 per cent in construction, where differing provincial building codes cause delays.",
+    "context": "Ontario builders, contractors and firms selling across provincial lines may want to follow any reforms to building codes and electricity trade, which the report names as priority sectors.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/01/removing-internal-trade-barriers-could-boost-real-gdp-by-24-by-2040-deloitte/",
+    "evidence": "removing internal trade barriers could increase canada's real gross domestic product by 2.4 per cent by 2040"
+  }
+]
