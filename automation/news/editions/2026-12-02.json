@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-02",
+    "category": "Finance",
+    "headline": "Scotiabank fourth-quarter profit rises to $2.6 billion as interest income grows",
+    "summary": "Bank of Nova Scotia said net income attributable to common shareholders was $2.6 billion, or $2.15 per share, for the three months ended October 31, up from $2.1 billion, or $1.65 per share, a year earlier. Interest income rose to $5.77 billion from $5.59 billion.",
+    "context": "Big bank results show how lenders are handling higher rates and credit risk, which can shape loan pricing and appetite for Ontario business and property borrowers.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-reports-higher-quarterly-profit-on-interest-income-boost",
+    "evidence": "The bank’s net income attributable to common shareholders came in at $2.6 billion, or $2.15 per share"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Finance",
+    "headline": "BMO raises its quarterly dividend to $1.77 as fourth-quarter profit reaches $2.52 billion",
+    "summary": "BMO Financial Group reported fourth-quarter profit of $2.52 billion, or $3.40 per diluted share, up from $2.30 billion a year earlier. Its provision for credit losses fell to $718 million from $755 million, and the quarterly dividend rises by six cents to $1.77 per share.",
+    "context": "Credit loss provisions at a major Canadian lender offer one read on how business and household borrowers are coping, which can affect lending conditions for Ontario owners.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/bmo-financial-group-reports-q4-profit-up-from-year-ago-raises-dividend",
+    "evidence": "The bank says it will now pay a quarterly dividend of $1.77 per share, an increase of six cents per share."
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Finance",
+    "headline": "Telus agrees to sell Telus Health's retirement and benefits unit to Birch Hill for about $725 million",
+    "summary": "Telus Corp. signed a deal to sell Telus Health's retirement and benefits business to private equity firm Birch Hill Equity Partners for about $725 million, with net proceeds going to reduce debt. The deal needs regulatory approvals in Canada and the U.S. and is expected to close by the end of the first quarter of 2027.",
+    "context": "A Canadian private equity firm buying a corporate carve-out is a reference point for Ontario owners and investors following deal activity in business services.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/telus-selling-telus-healths-retirement-and-benefits-business-to-private-equity-firm",
+    "evidence": "Birch Hill Equity Partners Management Inc. for about $725 million"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Finance",
+    "headline": "Seaspan buys Ontario Shipyards, which runs yards in Hamilton, St. Catharines and Thunder Bay",
+    "summary": "Vancouver-based Seaspan Shipyards said Tuesday it has acquired Ontario Shipyards, including its current operations, assets and workforce, and plans no changes to management or staff. The business, renamed Seaspan Ontario Shipyards, has between 200 and 250 employees at its St. Catharines yard.",
+    "context": "A national shipbuilder buying an Ontario industrial business could matter for Great Lakes suppliers, trades and landlords near the Hamilton, St. Catharines and Thunder Bay yards.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/hamilton/seaspan-ontario-shipyards-st-catharines-ontario-9.7443570",
+    "evidence": "Seaspan Shipyards has acquired Ontario Shipyards, the company said in a news release on Tuesday"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Real estate",
+    "headline": "CIBC's Benjamin Tal says the mortgage renewal crunch could ease as soon as February 2027",
+    "summary": "CIBC deputy chief economist Benjamin Tal said renewal pain from pandemic-era low rates could drop off as soon as February 2027. Equifax's third-quarter report showed a 31.1% jump in Canada's 90-plus-day mortgage balance delinquency rate, its highest level since tracking began in 2013.",
+    "context": "Renewal timing and arrears affect refinancing, forced sales and lender caution in Ontario housing, which owners and investors may want to track alongside rate decisions.",
+    "source": "STOREYS",
+    "url": "https://storeys.com/mortgage-renewal-cliff-eighth-inning",
+    "evidence": "the renewal pain that came out of pandemic-era low interest rates could drop off as soon as February 2027"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "Finance",
+    "headline": "Stelco brings back all 175 laid-off workers at its Hamilton Works steel plant",
+    "summary": "Workers at Stelco's Hamilton Works facility are back nearly two months after the steelmaker idled its finishing operations and laid off 175 employees. They will do maintenance and safety training before operations fully resume in mid-January. Stelco had cited U.S. tariffs, shrinking demand and foreign steel imports.",
+    "context": "Hamilton's steel operations support local suppliers, trades and industrial landlords, so the restart is worth following for owners with customers or tenants in that supply chain.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/01/stelco-workers-return-to-hamilton-ont-steel-plant-nearly-two-months-after-layoffs",
+    "evidence": "Workers at Stelco’s Hamilton Works facility are back on the job nearly two months after the steelmaker idled its finishing operations"
+  }
+]
