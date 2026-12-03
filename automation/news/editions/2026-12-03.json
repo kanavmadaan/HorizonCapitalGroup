@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "RBC fourth-quarter profit rises to $5.79 billion and the dividend goes to $1.89",
+    "summary": "Royal Bank of Canada earned $5.79 billion, or $4.08 per diluted share, in the quarter ended Oct. 31, up from $5.43 billion, or $3.76, a year earlier. Adjusted earnings of $4.13 per share were just below the $4.14 analyst average. The quarterly dividend rises 13 cents to $1.89. Credit-loss provisions fell to $913 million from $1.01 billion.",
+    "context": "Profit, credit-loss provisions and the dividend at Royal Bank are a read on credit conditions that can affect mortgages and business loans for Ontario borrowers.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/rbc-reports-q4-profit-up-from-year-ago-raises-quarterly-dividend",
+    "evidence": "RBC earned $5.79 billion or $4.08 per diluted share for the quarter ended Oct. 31"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "TD profit rises to $4.20 billion as its quarterly dividend increases to $1.16",
+    "summary": "TD Bank Group reported fourth-quarter profit of $4.20 billion, or $2.43 per diluted share, for the quarter ended Oct. 31, up from $3.28 billion, or $1.82, a year earlier. Adjusted earnings of $2.44 per share were below the $2.49 analyst average. The dividend rises to $1.16 from $1.12. Credit-loss provisions were $1.06 billion, up from $982 million.",
+    "context": "Credit-loss provisions and the dividend at TD are worth following for Ontario owners who rely on bank mortgages and operating credit.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/td-raises-dividend-reports-420b-qq4-profit-up-from-328b-a-year-ago",
+    "evidence": "reported a fourth-quarter profit of $4.20 billion, up from $3.28 billion in the same quarter last year"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "CIBC raises its quarterly dividend to $1.27 as fourth-quarter profit hits $2.33 billion",
+    "summary": "CIBC reported fourth-quarter profit of $2.33 billion, or $2.41 per diluted share, for the quarter ended Oct. 31, up from $2.18 billion, or $2.20, a year earlier. Adjusted earnings of $2.58 a share were above the $2.52 analyst average. The dividend rises to $1.27 from $1.07. Provisions for credit losses were $625 million, compared with $605 million.",
+    "context": "The dividend increase and the credit-loss provision at CIBC are worth following for Ontario owners who borrow against property or operating lines.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/2026/12/03/cibc-reports-q4-profit-up-from-year-ago-raises-quarterly-dividend",
+    "evidence": "CIBC raised its quarterly dividend as it reported a fourth-quarter profit of $2.33 billion, up from $2.18 billion"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "CPP Investments and Apollo agree to buy Capital Power in a $14-billion cash deal",
+    "summary": "CPP Investments and Apollo Funds agreed to buy Capital Power in a $14-billion all-cash deal that pays $85 a share. CPP Investments expects about a 35 per cent interest, with OMERS and Temasek investing alongside Apollo. The deal needs shareholder and regulatory approval and is expected to close in the second half of 2027.",
+    "context": "OMERS is investing alongside CPP Investments in a power producer. Owners tracking private capital and electricity demand may want to follow the vote and closing conditions.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/cpp-investments-and-apollo-funds-sign-deal-to-buy-capital-power",
+    "evidence": "have signed a deal to buy Capital Power Corp. in a $14-billion all-cash deal"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Real estate",
+    "headline": "Greater Toronto home sales fall 9.9 per cent in November and the average price is $991,853",
+    "summary": "TRREB reported 4,471 Greater Toronto home sales in November 2026, down 9.9 per cent from November 2025. New listings were 10,207, down 8.4 per cent. The composite benchmark fell 4.4 per cent year over year, and the average selling price was $991,853, down 4.6 per cent. Seasonally adjusted sales and new listings were lower than in October 2026.",
+    "context": "November sales, listings and prices across the Greater Toronto Area show the resale conditions owners and private investors are operating in.",
+    "source": "TRREB",
+    "url": "https://trreb.ca/trreb-consumer-confidence-remains-key-factor-in-november-gta-real-estate-market",
+    "evidence": "reported 4,471 home sales through TRREB's MLS® System in November 2026"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "Business labour productivity fell 0.6% in the third quarter as unit labour costs rose",
+    "summary": "Statistics Canada said business labour productivity fell 0.6% in the third quarter of 2026 after a 1.2% rise in the second quarter. Hours worked rose 1.2%, faster than a 0.6% gain in real value added. Productivity fell in 14 of 16 main sectors, with real estate and rental and leasing among the largest contributors. Unit labour costs rose 0.9%.",
+    "context": "The productivity decline, including in real estate and rental and leasing, and higher unit labour costs are a backdrop for Ontario owners managing wages and output.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm",
+    "evidence": "The labour productivity of Canadian businesses decreased 0.6% in the third quarter, after rising 1.2% in the second quarter."
+  }
+]
