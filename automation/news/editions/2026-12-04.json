@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-04",
+    "category": "Finance",
+    "headline": "Canada's unemployment rate falls to 6.4% as November employment edges up by 24,000",
+    "summary": "Statistics Canada said employment edged up by 24,000 in November, or 0.1%, and the unemployment rate fell 0.3 percentage points to 6.4%. In Ontario, employment was little changed for a fourth consecutive month and the unemployment rate was 7.2%. Jobs in finance, insurance, real estate, rental and leasing rose by 24,000.",
+    "context": "Ontario owners can read the 7.2% provincial unemployment rate, and the national gains in finance, real estate and construction, as a gauge of hiring and household income.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+    "evidence": "The unemployment rate in the province was 7.2%, little changed both in the month"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Finance",
+    "headline": "National Bank lifts its quarterly dividend to $1.43 as profit rises 19%",
+    "summary": "National Bank of Canada said fourth-quarter profit rose 19 per cent from a year earlier, to $1.26 billion or $3.13 per diluted share, for the quarter ended Oct. 31. The quarterly dividend rises 11 cents to $1.43. Its provision for credit losses was $240 million, down from $244 million.",
+    "context": "The dividend, profit and credit-loss provision at National Bank offer a read on lending conditions that can affect mortgages and business credit for Ontario borrowers.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/national-bank-reports-q4-profit-up-19-per-cent-from-year-ago-raises-dividend/",
+    "evidence": "it will now pay a quarterly dividend of $1.43 per share, an increase of 11 cents"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "House passes the Building Canada Strong Act by 169 votes to 153",
+    "summary": "The House of Commons passed Bill C-39, the Building Canada Strong Act, by 169 votes to 153. The 232-page bill is meant to speed up federal approvals for major projects and revise federal labour laws. It goes to the Senate before it can become law.",
+    "context": "Ontario owners following major-project approvals, construction timelines and workplace rules may want to track the bill as it moves to the Senate.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/liberal-mps-pass-contentious-bill-c-39-legislation-set-to-go-to-senate/",
+    "evidence": "the legislation passed 169 to 153 due to Prime Minister Mark Carney's slim majority"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Real estate",
+    "headline": "Toronto proposes zoning to allow more housing near 120 transit station areas",
+    "summary": "City staff outlined zoning updates that would allow multiplexes, small apartment buildings and greater height within a 10-minute walk of major transit stations. The proposal covers 120 station areas the province approved in August 2025. The housing committee chair expects council to consider it in the new year.",
+    "context": "Builders, landowners and lenders near Toronto transit stations may want to follow the zoning proposal, which still needs city council approval.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/proposed-zoning-bylaws-transit-hubs-9.7446827",
+    "evidence": "allow developers to build more in neighbourhoods within a 10-minute walk from these transit hubs"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Real estate",
+    "headline": "CMHC says single-income workers in Toronto have little access to new homes",
+    "summary": "CMHC found that industry-average earnings in Toronto gave little or no access to newly built ownership housing on one income in 2025. In Ottawa, a new row home was affordable for workers in 3 of 17 industries. The study uses a 30% of income benchmark for rents and mortgage payments.",
+    "context": "Toronto and Ottawa employers, landlords and builders can use the comparison of industry pay with new rents and mortgage payments when judging who can afford new supply.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/research-reports/accelerate-supply/can-local-workers-afford-the-new-housing-being-built",
+    "evidence": "In Toronto and Vancouver, industry-average earnings on a single income provided little or no access"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Real estate",
+    "headline": "Canada and Ontario back 14 new housing units at a completed Newmarket project",
+    "summary": "Canada and Ontario announced more than $2.3 million through the Canada-Ontario Community Housing Initiative and more than $2.3 million through the Affordable Housing Fund for Blue Door's project at 835 Gorham Street in Newmarket. The completed building has 10 affordable homes and four transitional units.",
+    "context": "York Region landlords, non-profits and builders can see how federal and provincial funding was paired on a small completed affordable housing project.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/new-affordable-housing-coming-newmarket",
+    "evidence": "announced over $2.3 million in funding through the Canada-Ontario Community Housing Initiative"
+  }
+]
