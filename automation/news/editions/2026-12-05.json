@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-05",
+    "category": "Finance",
+    "headline": "Toronto staff estimate a $1.1 billion hole in the 2027 city budget",
+    "summary": "Senior bureaucrats estimated a $1.1 billion hole in Toronto's 2027 financial plan. The city is roughly $100 million worse off than expected this year, and land transfer tax is about $35 million below plan in a slower real estate market. Mayor Olivia Chow estimates a $500 million loss of operating funding when the provincial New Deal expires.",
+    "context": "Council will consider a higher hotel tax, a levy on commercial parking spaces and a $2 monthly cellphone fee. Those choices, and the land transfer tax shortfall, matter to owners, landlords and businesses that pay Toronto fees.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/toronto-difficult-budget-issues-9.7448527",
+    "evidence": "estimated there would be a $1.1-billion hole"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Finance",
+    "headline": "Hitachi to build 40 mining trucks in Guelph under a $455 million deal",
+    "summary": "Hitachi will build 40 320-tonne haul trucks in Guelph under a $455 million agreement with Troilus Mining, using Algoma steel from Sault Ste. Marie. Wajax will provide parts, maintenance and training. The first 6 trucks are expected in early 2028. Hitachi has added 20 workers and kept 130. It is described as worth up $1.9 billion over 26 years.",
+    "context": "The Guelph order uses Sault Ste. Marie steel and adds parts and training work for Mississauga-based Wajax, which manufacturers and suppliers in Ontario may want to follow.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/hitachi-mining-truck-manufacturing-troilus-9.7448086",
+    "evidence": "build 40 ultra-class haul trucks at its Guelph, Ont., facility as part of a $455-million agreement"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Real estate",
+    "headline": "Toronto councillor proposes a freeze on data centres of 5,000 square metres or more",
+    "summary": "Coun. Alejandra Bravo asked council to pause proposed data centres and expansions of 5,000 square metres or larger for up to one year while planners review noise, air, electricity and water impacts. The motion goes to committee unless a two-thirds majority debates it next week. Chow's office said she believes the city needs a moratorium.",
+    "context": "Owners and builders of large industrial sites in Toronto would face a pause on new data centres of that size if council adopts the motion, while a zoning review looks at utilities and local impacts.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/toronto-city-councillor-proposing-1-year-freeze-data-centres-9.7448250",
+    "evidence": "The freeze would apply to proposed facilities and expansions of 5,000 square metres, or larger"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Real estate",
+    "headline": "RioCan agrees to issue $150 million more of debentures maturing in 2033",
+    "summary": "RioCan agreed to issue an additional $150 million of 4.308% Series AQ senior unsecured debentures maturing on March 11, 2033. The notes will be sold at $96.058 per $100, a re-opening yield of 5.050%, and an all-in rate of 4.840% after hedges. Proceeds repay existing debt. Closing is expected on December 10, 2026.",
+    "context": "The price and yield show what a large Canadian retail landlord is paying to lock in long-term debt, a reference point for Ontario owners watching commercial property financing.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/04/riocan-real-estate-investment-trust-announces-offering-of-an-additional-150-million-of-series-aq-senior-unsecured-debentures",
+    "evidence": "agreed to issue an additional $150 million principal amount"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Real estate",
+    "headline": "Canada and Ontario back 15 affordable homes now open in Perth",
+    "summary": "Canada and Ontario announced more than $1.3 million through the Canada-Ontario Community Housing Initiative for a Perth project delivering 15 affordable units. The two-storey building at 63 Halton Street is now open, with eleven one-bedroom units and four two-bedroom units. The Town of Perth provided the land for $1.00.",
+    "context": "The Perth building shows how federal and provincial housing funds were paired with municipal land in eastern Ontario on a small project that is already open.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/new-affordable-housing-coming-perth",
+    "evidence": "announced more than $1.3 million in funding through the Canada-Ontario Community Housing Initiative"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Finance",
+    "headline": "Ontario pledges up to $1 billion in equity for Toronto's defence bank bid",
+    "summary": "Toronto submitted its bid Thursday to host the Defence, Security and Resilience Bank. Ford's office said Ontario will provide up to $1 billion in founding equity, with access to Class A office space in downtown Toronto. Ottawa-Gatineau, Vancouver and Surrey have also bid. Canada will host the bank, with a European hub in Luxembourg.",
+    "context": "A headquarters in Toronto would add a multilateral lender and demand for downtown Class A office space, which owners of financial-district property and local finance firms may want to follow.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/politics/queens-park/2026/12/03/torontos-bid-to-host-defence-bank-includes-1-billion-deal-sweetener-from-province",
+    "evidence": "provide up to $1 billion in founding equity"
+  }
+]
