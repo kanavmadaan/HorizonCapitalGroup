@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-07",
+    "category": "Finance",
+    "headline": "Open Text to sell non-core cybersecurity business for US$800 million",
+    "summary": "Open Text agreed to sell its non-core cybersecurity business for small- and medium-sized businesses and consumers to Securonix for US$800 million. It receives US$400 million in cash on closing and an approximately US$400 million note, and plans to put the majority of the proceeds toward debt. Closing is expected in its 2027 financial year.",
+    "context": "Ontario investors and lenders who follow Open Text can see the cash and note split, and the plan to put the majority of the proceeds toward debt.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/07/open-text-selling-non-core-cybersecurity-business-for-us800m",
+    "evidence": "use the majority of the proceeds from the sale to reduce debt"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Finance",
+    "headline": "Interac says a Nov. 23 incident accessed data on fewer than 3,600 customers",
+    "summary": "Interac said an unauthorized party used AI-assisted methods on Nov. 23 to reach non-critical administrative reporting tools. The information relates to fewer than 3,600 financial institution customers and fewer than 4,300 employees at those institutions. Debit, e-Transfer and verification were not affected. It was dealt with within 24 hours.",
+    "context": "Ontario shops and firms that take Interac debit or e-Transfer can follow which reporting tools the company says were accessed and which payment services it says were not.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/interac-confirms-ai-assisted-data-security-incident",
+    "evidence": "fewer than 3,600 financial institution customers and fewer than 4,300 employees"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Finance",
+    "headline": "Retail sales hit $75.3 billion in September, up 8.3 per cent in a year",
+    "summary": "September retail sales reached $75.3 billion, up 8.3 per cent year over year, with higher sales in 17 of 18 commodity classes, Statistics Canada said. Automotive and household fuels rose 37.0 per cent. Automotive fuel sales rose 36.5 per cent, and food and beverages rose 3.7 per cent. An advance October figure, up 4.6 per cent, will be revised.",
+    "context": "Ontario retailers can separate the fuel jump from other goods. Food and beverage sales rose 3.7 per cent, while fuels were the largest increase in dollar terms.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261207/dq261207a-eng.htm",
+    "evidence": "Retail sales reached $75.3 billion in September, an increase of 8.3%"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Real estate",
+    "headline": "Ontario held 30.3 per cent of Canada's 2025 accommodation revenue",
+    "summary": "Accommodation operating revenue was $37.0 billion in 2025, up 3.1 per cent from 2024, Statistics Canada said. Ontario accounted for 30.3 per cent of that revenue. Operating profit margin was 17.6 per cent, largely unchanged from 17.7 per cent in 2024. Short-term rentals were 16.5 per cent of hotel, motor hotel and motel revenue.",
+    "context": "Hotel, motel and short-term rental owners in Ontario can set the province's 30.3 per cent share of national accommodation revenue beside the 16.5 per cent short-term rental share in the hotel group.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261207/dq261207b-eng.htm",
+    "evidence": "Ontario (30.3%) accounted for the largest share of operating revenue"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Finance",
+    "headline": "Market odds of a Bank of Canada hike on Wednesday stood at 90 per cent",
+    "summary": "The Bank of Canada is widely expected to raise its policy rate on Wednesday from 2.5 per cent, set by an October hike, the first in more than three years. Economists largely agreed November jobs data and third-quarter gross domestic product results point to a move that would take the rate to 2.75 per cent. LSEG put odds at 90 per cent as of Friday.",
+    "context": "Ontario owners with variable-rate mortgages, lines of credit or floating business loans may want to follow Wednesday's announcement, because that policy rate is the benchmark many lenders use to set those costs.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week",
+    "evidence": "Financial market odds for a rate hike on Wednesday stood at 90 per cent"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "Finance",
+    "headline": "Ontario LiUNA pension sets early retirement age to rise from 55 to 60",
+    "summary": "LiUNA Pension Fund of Central and Eastern Canada said the minimum early-retirement age will rise from 55 to 60, and annual hours for a pension credit will rise from 1,200 to 1,400, in the new year. Members say they were not consulted. The union represents over 70,000 people from Kitchener to Kingston and north to Muskoka.",
+    "context": "Builders and trades employers from Kitchener to Kingston and north to Muskoka may want to follow a pension rule that changes the early retirement age and the hours required for a credit.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/liuna-union-pension-change-early-retirement-members-9.7449635",
+    "evidence": "increasing the early retirement age from 55 to 60"
+  }
+]
