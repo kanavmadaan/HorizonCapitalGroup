@@ -2,6 +2,16 @@
   {
     "date": "2026-12-08",
     "category": "Real estate",
+    "headline": "Purpose-built rental vacancy rose to 4.2%, the highest since 1997",
+    "summary": "The national vacancy rate for purpose-built rental apartments rose 1.1 percentage points from last year to 4.2% in 2026, the highest since 1997, CMHC said. Rent growth for 2-bedroom apartments slowed from 5.1% to 2.8%. Turnover rose from 12.8% to 16.5%. Toronto, Ottawa and Edmonton remained broadly balanced.",
+    "context": "Ontario landlords and tenants can set the national 4.2% vacancy rate, the highest since 1997, beside CMHC's finding that Toronto and Ottawa remained broadly balanced.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/national-vacancy-rate-reaches-highest-level-since-1997",
+    "evidence": "rose 1.1 percentage points from last year to 4.2%, its highest level since 1997"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Real estate",
     "headline": "Ontario brokerage revenue fell 6.8% to $9.4 billion in 2025",
     "summary": "Operating revenue at Canadian real estate agent and broker offices declined 4.0% to $18.6 billion in 2025, after growth of 9.8% in 2024, Statistics Canada said. Ontario revenue fell 6.8% to $9.4 billion and still accounted for 50.7% of the national total. Fewer home sales weighed on Ontario, British Columbia and Alberta.",
     "context": "Ontario brokerages can set a 6.8% drop in provincial revenue, and a 50.7% share of the national total, beside the smaller 4.0% decline across Canada.",
@@ -48,15 +58,5 @@
     "source": "Statistics Canada",
     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208b-eng.htm",
     "evidence": "Canada's monthly international trade in services deficit widened from $0.5 billion in September to $0.6 billion"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "Real estate",
-    "headline": "Avison Young survey finds 61 per cent of office brokers expect more leasing",
-    "summary": "Avison Young's 2027 outlook, from a survey of 200 representatives last month, says 61 per cent of office brokers believe leasing will increase and 37 per cent expect it to stay stable. They cited high-quality space, particularly in Toronto. For industrial property, 43 per cent expect activity to improve and 46 per cent expect it to be stable.",
-    "context": "Ontario office and industrial owners can see how brokers in the survey split on leasing ahead, including those who point to high-quality space in Toronto. The shares are expectations from the survey.",
-    "source": "BNN Bloomberg",
-    "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/07/office-demand-expected-to-rise-in-2027-avison-young-report/",
-    "evidence": "61 per cent of office brokers believe leasing activity will increase"
   }
 ]
