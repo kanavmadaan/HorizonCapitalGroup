@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-09",
+    "category": "Finance",
+    "headline": "Bank of Canada raises its policy rate to 2.75 per cent, a second straight hike",
+    "summary": "The Bank of Canada raised its key policy rate to 2.75 per cent on Wednesday, a 25 basis point increase and the second in a row. The benchmark is now at the middle of the neutral range. Governor Tiff Macklem said that leaves policy well positioned to manage risks from higher energy prices. October inflation was 3.1 per cent.",
+    "context": "Ontario borrowers with variable-rate mortgages, lines of credit or floating business loans can follow the new 2.75 per cent policy rate that many lenders use to set those costs.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks",
+    "evidence": "hiked its key policy rate to 2.75 per cent on Wednesday"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Finance",
+    "headline": "Multinational jobs in Canada fell 0.5% to 5.30 million in 2025",
+    "summary": "Jobs at multinational enterprises in Canada declined by 0.5% to 5.30 million in 2025, the first drop since 2020, Statistics Canada said. Their merchandise exports fell 1.4% to $601.2 billion, while capital investment rose 2.3% to $235.3 billion. These firms accounted for 36.8% of corporate-sector jobs.",
+    "context": "Ontario owners who supply or work inside multinational firms can set a smaller 2025 job count and lower goods exports beside higher capital spending.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261209/dq261209b-eng.htm",
+    "evidence": "declined by 0.5% to 5.30 million in 2025"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Real estate",
+    "headline": "Toronto asking rents rose 2.4% in November to $2,568 as the national average fell",
+    "summary": "Average asking rent in Toronto rose 2.4 per cent year over year in November to $2,568, Rentals.ca and Urbanation said. It was a second monthly increase after more than two years of declines. The national average fell 2.3 per cent to $2,027, the 26th consecutive month of annual decline. Toronto two-bedroom rents rose 3.5 per cent to $2,930.",
+    "context": "Toronto landlords and tenants can set a 2.4 per cent rise in asking rents beside declines in Hamilton, Scarborough and Mississauga.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/rents-toronto-rising-9.7453301",
+    "evidence": "Toronto rents rose 2.4 per cent year-over-year in November to $2,568"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "Finance",
+    "headline": "Ontario defence plan sets 2035 targets of 43,000 jobs and $6 billion in GDP",
+    "summary": "Ontario has launched a 10-year defence industrial strategy. Its 2035 targets are 43,000 jobs, $6 billion in provincial GDP and over $400 million a year in provincial tax revenue. The province says more than 300 companies already generate over $5 billion in annual revenue and employ about 13,000 workers.",
+    "context": "Manufacturers, mines and technology firms in Ontario can follow a provincial plan that ties defence work to jobs, supply chains and export reach.",
+    "source": "Government of Ontario",
+    "url": "https://www.ontario.ca/page/forging-next-frontier-ontario-defence-industrial-strategy",
+    "evidence": "by 2035, create 43,000 good-paying jobs, contribute $6 billion to provincial GDP"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Real estate",
+    "headline": "Survey finds 61 per cent of office brokers expect leasing to rise in 2027",
+    "summary": "Avison Young's 2027 outlook, from a survey of 200 representatives last month, says 61 per cent of office brokers expect leasing to increase, 37 per cent expect it to stay stable and two per cent expect a decline. They cited Toronto, Calgary and Montreal. In industrial, 43 per cent expect improvement and 11 per cent a decline.",
+    "context": "Ontario office and industrial owners can see how the surveyed brokers described 2027 leasing, including Toronto among the office markets they named.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/news/canada/2026/12/07/office-demand-expected-to-rise-in-2027-avison-young-report/",
+    "evidence": "61 per cent of office brokers believe leasing activity will increase"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Finance",
+    "headline": "CRA outlines a three-year plan to simplify tax filing for small businesses",
+    "summary": "The Canada Revenue Agency set out a three-year plan on Monday to make tax filing easier for small businesses, including a 14-point plan to pre-populate some returns and expand callbacks. A spring report put the 2022 gross tax gap at $59.6 billion, 16 per cent of federal revenue, and the net gap at $34.7 billion, or 9.3 per cent.",
+    "context": "Ontario small business owners can follow a federal plan that promises simpler returns, alongside the agency's latest estimate of unpaid tax.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/07/canada-revenue-agency-moves-to-reduce-common-tax-irritants-for-small-businesses/",
+    "evidence": "outlined the agency's new three-year plan in Ottawa on Monday"
+  }
+]
