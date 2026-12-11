@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-11",
+    "category": "Real estate",
+    "headline": "Ontario building permits rise 20.0% to $5.9 billion in October",
+    "summary": "In October, the value of Canadian building permits increased $1.1 billion, or 9.0%, to $13.6 billion, reversing a $1.0 billion decline in September. Residential intentions rose 15.3% to $8.6 billion. Ontario led the multi-family gain, at $620.4 million, and provincial permits totalled $5.9 billion, up 20.0%.",
+    "context": "Ontario owners and lenders can see where construction intentions moved in October, before projects start. The provincial total and the multi-family gain show how much new housing work was authorized beside the national rebound.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm",
+    "evidence": "$5.9 billion October 2026 20.0% (monthly change)"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Finance",
+    "headline": "Household net worth edged down as real estate values fell 0.6%",
+    "summary": "Household net worth edged down in the third quarter of 2026 as liabilities grew faster than assets. Residential real estate values fell 0.6% to $8,741.4 billion after two quarterly increases. Net worth stood at $19.5 trillion, or $466,808 per capita, while household liabilities rose 1.1%.",
+    "context": "Real estate is a large part of household wealth, and mortgages are a large part of household debt. Ontario owners can follow a quarter when property values fell and liabilities rose.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211a-eng.htm",
+    "evidence": "Household residential real estate values fell by 0.6% in the third quarter of 2026"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Finance",
+    "headline": "Ontario held 61.4% of consumer-rental revenue as the sector grew 2.4%",
+    "summary": "Operating revenue for consumer goods rental and general rental centres rose 2.4% to $3.9 billion in 2025, the same pace as in 2024. Expenses increased 2.5% to $3.1 billion, and the operating margin eased from 21.1% to 20.9%. Ontario accounted for 61.4% of the revenue.",
+    "context": "Firms that rent household goods or equipment in Ontario make up most of this national industry. The revenue, expense and margin results show whether that business kept last year's pace.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211c-eng.htm",
+    "evidence": "Ontario (61.4%) accounted for the largest share of total operating revenues in 2025"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Finance",
+    "headline": "Canada and Ontario will provide Stellantis up to $159 million a year",
+    "summary": "Stellantis, Unifor, Ontario and the federal government have a three-year deal to redevelop the Brampton assembly plant as a multi-use industrial park and keep it with Stellantis. The governments agreed to provide up to $159 million a year, about one-third from Ontario and the rest from Ottawa. Unifor says the sale to Roshel has been reversed.",
+    "context": "Brampton suppliers and workers can follow a deal that keeps the assembly plant with Stellantis and brings provincial and federal money while the parties look for new industrial uses.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942",
+    "evidence": "agreed to provide up to $159 million per year to support workers through the transition"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Real estate",
+    "headline": "Toronto council votes to lift the hotel tax to 8.5% and levy parking",
+    "summary": "Toronto council voted to raise hotel and Airbnb tax rates from six per cent to 8.5 per cent on March 1, 2027, and to add a commercial parking levy on Jan. 1, 2029. Staff said those two measures could bring in $210 million a year. The levy is estimated at $0.50 to $1 per space per day after the first 15 spaces.",
+    "context": "Hotel operators and owners of commercial lots in Toronto face higher costs once these votes take effect. The parking levy skips the first 15 spaces, so smaller plazas are treated differently from large lots.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/toronto-hotel-tax-hike-parking-council-9.7455879",
+    "evidence": "voted Thursday to hike hotel and Airbnb tax rates and implement a levy on commercial parking spaces"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "Real estate",
+    "headline": "Ottawa Community Housing adds 336 and 273 rental units in Little Italy",
+    "summary": "Ottawa Community Housing is building 336 units at Gladstone Village and 273 units at Phase 2 of Mosaïq Ottawa in Little Italy, more than 600 homes over the next year. Of the units, 30 per cent are set at 80 per cent of median market rent and 70 per cent at average market rent.",
+    "context": "These projects add rental homes in Ottawa for households who earn too much for deep subsidies but still find market rents hard to pay. Builders can see how a public landlord is pricing that middle band.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-community-housing-s-2-latest-projects-cater-to-a-different-kind-of-renter-9.7452978",
+    "evidence": "will supply more than 600 new homes over the next year"
+  }
+]
