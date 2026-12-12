@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-11",
+    "category": "Real estate",
+    "headline": "Chartwell agrees to buy 27 retirement residences for $2.55 billion",
+    "summary": "Chartwell Retirement Residences has agreed to acquire 27 retirement residences across six provinces for $2.55 billion from Revera Inc. The purchase includes seniors' homes in Quebec, Ontario and Western Canada and will expand Chartwell's portfolio by 19%.",
+    "context": "Retirement residence operators and investors in Ontario can follow a purchase that adds homes in the province. A 19% larger portfolio shows the scale of the addition beside the residences Chartwell already runs.",
+    "source": "Financial Post",
+    "url": "https://financialpost.com/real-estate/chartwell-acquire-27-retirement-residences-billion-deal/",
+    "evidence": "agreed to acquire 27 retirement residences across six provinces for $2.55 billion"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Real estate",
+    "headline": "Ontario urges Toronto to reverse its freeze on large data centres",
+    "summary": "On Friday, Ministers Stephen Lecce and Vic Fedeli asked Mayor Olivia Chow to reverse Toronto's freeze on large data centres. Council voted Thursday for a pause of one year, and up to two years, on hyperscale facilities of 5,000 square metres or more. The city expects a $1.1 billion budget hole in 2027.",
+    "context": "Firms planning a large data centre in Toronto, and owners of sites that could host one, can follow a provincial request to undo a pause that Mississauga and Oakville have also put in place.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/ontario-toronto-moratorium-data-centres-9.7457528",
+    "evidence": "slamming Toronto's decision to freeze the construction of new data centres and urging the city to reverse it"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "Finance",
+    "headline": "Southern Ontario firms win $185.5 million in Darlington reactor work",
+    "summary": "On Friday, Ontario awarded nine southern Ontario companies contracts worth a combined $185.5 million for the small modular reactor beside Darlington in Bowmanville. It is the first of four reactors Ontario Power Generation plans there. In 2025, the project was estimated at $20.9 billion, and this first reactor is expected to cost $7.7 billion.",
+    "context": "Manufacturers and trades employers in southwestern Ontario can see local firms supplying the Darlington reactor. The contract total sits beside the estimated cost of the first unit.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/southern-ontario-contracts-small-modular-reactor-darlington-9.7457632",
+    "evidence": "awarded contracts worth a combined $185.5 million by the provincial government"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Finance",
+    "headline": "Ontario sets industrial carbon unit prices at $95, $100 and $115",
+    "summary": "Ontario aligned industrial carbon prices with the federal benchmark. Units for emissions years 2026 to 2030, bought in 2027 to 2031, cost $95 in 2027, $100 in 2028-2030 and $115 in 2031. Lower compliance costs are expected to be $0.8 billion from 2027 to 2031. Emissions are expected to be 0.9 million tonnes higher in 2030 than the current design.",
+    "context": "Large manufacturers, resource producers and electricity generators in Ontario pay this industrial carbon price. The posted unit prices and the $0.8 billion compliance-cost figure set the path for emissions years 2026 to 2030.",
+    "source": "Government of Ontario",
+    "url": "https://ero.ontario.ca/notice/026-0935",
+    "evidence": "expected to be $0.8 billion during 2027 to 2031"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Finance",
+    "headline": "November arrivals to Canada rose 4.3 per cent to 4.3 million",
+    "summary": "In November, the preliminary number of international arrivals to Canada by air and automobile totalled 4.3 million, up 4.3 per cent from the same month in 2025. The count combines Canadian-resident return trips with trips by U.S. and overseas residents. Canadian-resident returns from abroad stood at 2.9 million, up 3.9 per cent from a year earlier.",
+    "context": "Hotels, restaurants and attractions in Ontario serve visitors to Canada and residents returning from trips. This November count is a preliminary air and automobile indicator, published ahead of the full travel figures.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261210/dq261210c-eng.htm",
+    "evidence": "by air and automobile totalled 4.3 million, up 4.3% from the same month in 2025"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "Finance",
+    "headline": "Ontario maple syrup harvest falls 2.8 per cent to 671,000 gallons",
+    "summary": "Ontario producers harvested 671,000 gallons of maple syrup in 2026, a decrease of 2.8 per cent from the previous year, after unfavourable weather and temperature swings. Canadian production was 19.2 million gallons, up 1.5 per cent from 2025, the second-largest harvest on record. Quebec accounted for 90.5 per cent of the national total.",
+    "context": "Ontario maple businesses can set their smaller 2026 crop, after a difficult season, beside a larger national harvest. Quebec accounted for most of the Canadian gallons.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261210/dq261210d-eng.htm",
+    "evidence": "Ontario producers harvested 671,000 gallons of maple syrup in 2026, a decrease of 2.8%"
+  }
+]
