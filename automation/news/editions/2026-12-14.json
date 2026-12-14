@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-14",
+    "category": "Finance",
+    "headline": "Canada's inflation rate slows to 2.4% in November as gasoline prices fall",
+    "summary": "The consumer price index rose 2.4% year over year in November, following a 3.1% increase in October. Gasoline prices fell 13.6% from October, the largest monthly drop since April 2020. Shelter prices rose 1.4% on the year, and prices for food bought in stores rose 1.5%.",
+    "context": "Shelter, grocery and fuel prices shape costs for Ontario households and for owners of homes and commercial property. The November slowdown was led by gasoline, while shelter was still up from a year earlier.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+    "evidence": "The Consumer Price Index (CPI) rose 2.4% year over year in November, following a 3.1% increase in October."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Finance",
+    "headline": "Ontario manufacturing sales rise 2.7% to $34.1 billion in October",
+    "summary": "Ontario manufacturing sales increased 2.7% to $34.1 billion in October, with higher sales in 15 of 21 subsectors. Petroleum and coal products rose 15.3%, transportation equipment 4.0% and machinery 8.4%. Motor vehicle parts contributed the most within transportation equipment, rising 7.0%.",
+    "context": "Sales of petroleum products, transportation equipment and machinery in Ontario all rose. Plant owners, suppliers and lenders can follow that monthly result.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214b-eng.htm",
+    "evidence": "In Ontario, manufacturing sales increased 2.7% to $34.1 billion in October, on higher sales in 15 of 21 subsectors."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Real estate",
+    "headline": "Architecture revenue rises 2.6% to $7.8 billion as Ontario gains $55.1 million",
+    "summary": "Operating revenue for architectural and landscape architectural services grew 2.6% in 2025 to $7.8 billion, the slowest annual gain since 2020. Ontario's revenue rose $55.1 million, second to Alberta. Multi-family housing's share of sales rose to 19.6% from 17.2% in 2021, while single-family homes fell to 4.7% from 6.1%.",
+    "context": "The mix of work in architects' offices is an early read on Ontario building plans, including apartments, houses and institutional projects, before those jobs show up in permits and construction.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214c-eng.htm",
+    "evidence": "grew 2.6% in 2025 to reach $7.8 billion. This was the slowest year-over-year growth rate since 2020."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Finance",
+    "headline": "New vehicle sales rise 0.2% in October as dollar sales gain 5.6%",
+    "summary": "Canada sold 165,940 new motor vehicles in October, up 0.2% from a year earlier, while dollar sales rose 5.6%. New zero-emission vehicles increased 40.6% to 20,600 and accounted for 12.4% of sales, compared with 8.8% in October 2025.",
+    "context": "Ontario dealers, lenders and parts suppliers sell and supply into this national market. The unit count and the zero-emission share show the demand those businesses are filling.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214d-eng.htm",
+    "evidence": "There were 165,940 new motor vehicles sold in Canada in October, an increase of 0.2% from the same month one year earlier."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Real estate",
+    "headline": "Ottawa purpose-built vacancy rises to 3.8% as two-bedroom rent hits $2,040",
+    "summary": "CMHC's rental report, released last week, found Ottawa's purpose-built vacancy rose to 3.8 per cent in 2026, from three per cent in 2025. Average two-bedroom purpose-built rent rose to $2,040 from $1,926, about 2.8 per cent. Vacancy was higher in newer buildings.",
+    "context": "Ottawa landlords are seeing more vacant purpose-built units, especially in newer buildings, while the average two-bedroom rent is still higher than a year earlier. That mix is the leasing backdrop for owners of those buildings.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/ottawa/rental-vacancies-rising-in-ottawa-affordability-still-a-challenge-says-cmhc-9.7459731",
+    "evidence": "Ottawa's vacancy rate rose to 3.8 per cent in 2026, up from three per cent in 2025."
+  },
+  {
+    "date": "2026-12-13",
+    "category": "Finance",
+    "headline": "U.S. says auto, steel and aluminum issues still block a Canada trade deal",
+    "summary": "Greer said issues remain on autos, steel and aluminum, and both countries lowered expectations for a G20 deal in Miami. Section 338 tariffs levelled 50 per cent duties on about five per cent of Canadian exports, concentrated in Ontario, B.C. and Quebec. Trump threatened to raise auto tariffs on Canada to 50 per cent in January without a deal.",
+    "context": "Ontario auto, steel and aluminum employers are in the sectors these talks are stuck on. The threat of higher auto tariffs in January is one reason those firms are watching the meetings.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/13/canada-us-trade-talks-stalled-on-auto-steel-aluminum-us-trade-rep/",
+    "evidence": "Issues in key trading sectors are standing in the way of an interim trade deal between the United States and Canada"
+  }
+]
