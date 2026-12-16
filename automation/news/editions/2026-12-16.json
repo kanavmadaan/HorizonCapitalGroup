@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-16",
+    "category": "Real estate",
+    "headline": "Two-bedroom asking rent falls 4.1% to $2,130; Toronto's is $2,680",
+    "summary": "Two-bedroom asking rent across census metropolitan areas averaged $2,130 in the third quarter of 2026, down 4.1% from a year earlier. Toronto's asking rent was $2,680 and paid rent was $2,160. The Ontario part of Ottawa-Gatineau was $2,380. Asking rent rose 5.9% in Belleville-Quinte West and 4.1% in Greater Sudbury. Paid rent rose 8.2% in London.",
+    "context": "Ontario landlords and tenants can compare advertised two-bedroom rents with rents already being paid. Two-bedroom asking rents were lower or unchanged in 31 census metropolitan areas and higher in 9.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216c-eng.htm",
+    "evidence": "was $2,130 per month in the third quarter of 2026, down 4.1% from the third quarter of 2025"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Finance",
+    "headline": "Ontario's October 1 population estimate is 16,283,081, up 0.1%",
+    "summary": "Ontario's population was estimated at 16,283,081 on October 1, 2026, up 0.1% from the previous period. The estimated flow of immigrants to Ontario was 63,375 in the third quarter, up 46.6% from a year earlier. Canada's population was 41,859,936 on October 1, up 61,529 (0.1%) from July 1.",
+    "context": "The provincial population estimate and the immigrant flow are the backdrop for Ontario housing demand, hiring and the customer base. National growth in the quarter was 61,529 people, or 0.1%.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
+    "evidence": "16,283,081 October 1, 2026 0.1% (period-to-period change)"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Finance",
+    "headline": "Ontario regular EI beneficiaries rise 0.4% to 185,540 in October",
+    "summary": "Ontario had 185,540 regular Employment Insurance beneficiaries in October 2026, up 0.4% on the month and up 0.4% from a year earlier. Across Canada, regular beneficiaries numbered 542,090, up 0.3% on the month.",
+    "context": "Ontario employers can see how many people were on regular Employment Insurance in October. The provincial count was higher than both the previous month and a year earlier.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216f-eng.htm",
+    "evidence": "185,540 October 2026 0.4% (monthly change)"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Real estate",
+    "headline": "Ontario municipalities ask the province for $53 million in housing funds",
+    "summary": "The Association of Municipalities of Ontario has asked the province, ahead of the 2027 budget, for $53 million in operating funding to secure nearly $400 million in federal capital. It said that could build nearly 11,000 highly supportive homes, with about $534 million a year in operating funding by Year 10.",
+    "context": "Municipalities say this operating money is what would secure the federal capital. Ontario owners and local employers can follow whether the 2027 budget includes the $53 million request.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/ontario-municipalities-homelessness-funding-9.7463184",
+    "evidence": "provide $53 million of operating funding to secure nearly $400 million in capital investment"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Finance",
+    "headline": "Canada's services exports rise 4.1% to $241.1 billion in 2025",
+    "summary": "Canada's exports of services rose 4.1% to $241.1 billion in 2025, and imports rose 3.8% to $237.9 billion. The services surplus was $3.2 billion, a third consecutive annual surplus. Commercial services exports grew 4.6% to $144.2 billion.",
+    "context": "Ontario firms that sell professional, financial, travel or transportation services abroad are part of this national total. Services exports exceeded imports for a third straight year.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261215/dq261215c-eng.htm",
+    "evidence": "Exports of services rose 4.1% to reach $241.1 billion in 2025 and imports were up 3.8% to $237.9 billion"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Real estate",
+    "headline": "Ontario posts a Mississauga zoning request for 42,209 square metres of offices",
+    "summary": "The province posted a request for a Minister's Zoning Order for five vacant blocks along Hurontario Street in Mississauga, for Derry Ten Limited (SmartCentres). It describes 42,209 square metres of office space, 19,368 square metres of retail and 7,146 square metres of industrial space, and about 2,385 jobs. Comments close on January 23, 2027.",
+    "context": "The lands are zoned for office and employment. The requested order would also allow retail uses that the notice says are not permitted in employment areas. The posting asks for comment and is not an approval.",
+    "source": "Government of Ontario",
+    "url": "https://ero.ontario.ca/notice/026-1221",
+    "evidence": "42,209 m² of office space, 19,368 m² of retail space, and 7,146 m² of industrial space"
+  }
+]
