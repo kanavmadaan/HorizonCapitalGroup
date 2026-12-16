@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-15",
+    "category": "Real estate",
+    "headline": "National home sales fall 4.4% in November and the average price is $662,124",
+    "summary": "Canadian MLS sales declined 4.4% from October to November 2026, and actual activity was 8.3% below November 2025. The national average sale price was $662,124, down 2.8% from a year earlier. The MLS Home Price Index fell 0.5% on the month and 2.9% on the year. New listings edged down 1.3%, and the sales-to-new-listings ratio eased to 47.1%.",
+    "context": "Ontario buyers, sellers and lenders are part of this national resale market. Sales and the average price were lower than a year earlier, and new listings also slipped from October.",
+    "source": "CREA",
+    "url": "https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november",
+    "evidence": "The number of home sales recorded over Canadian MLS® Systems declined by 4.4% on a month-over-month basis in November 2026"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Real estate",
+    "headline": "Ontario housing-start trend rises 2% to 54,662 while the national trend is flat",
+    "summary": "CMHC said the six-month trend in housing starts was flat in November at 246,550 units. Ontario's trend rose 2% to 54,662 from 53,408. In centres of 50,000 or more, Ontario completions rose 15.3% to 8,451 and units under construction fell 1.3% to 140,804. Toronto's trend increased by 1% to 22,461.",
+    "context": "Ontario builders, trades and project lenders can track a higher start trend and more completions, alongside fewer units still under construction. Toronto's trend edged up while the national trend was flat.",
+    "source": "CMHC",
+    "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-november-2026",
+    "evidence": "The six-month trend in housing starts was flat in November at 246,550 units"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Finance",
+    "headline": "Ontario wholesale sales fall 2.1% to $47.2 billion in October",
+    "summary": "Ontario wholesale sales, excluding petroleum and oilseed and grain, fell 2.1% to $47.2 billion in October. Motor vehicles and parts led the drop, down 5.5% to $9.8 billion. Nationally, the same sales measure declined 0.8% to $91.7 billion and was 6.7% higher than a year earlier.",
+    "context": "Ontario wholesalers, auto dealers and their lenders can see that October's decline was led by motor vehicles and parts. National sales on the same measure were still higher than a year earlier.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261215/dq261215b-eng.htm",
+    "evidence": "In Ontario, sales fell 2.1% to $47.2 billion."
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Finance",
+    "headline": "Ontario job vacancies fall to 173,200 as the national rate rises to 2.9%",
+    "summary": "There were 515,700 job vacancies in the third quarter of 2026, little changed from the previous quarter. Vacancies fell in Ontario to 173,200. The national vacancy rate reached 2.9%, up 0.1 percentage points from the second quarter. The average offered hourly wage was $29.10, up 2.3% from a year earlier.",
+    "context": "Ontario employers posted fewer open jobs than in the previous quarter. The national vacancy rate and the average wage offered for vacant jobs were both higher than the earlier comparisons in the release.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261215/dq261215a-eng.htm",
+    "evidence": "There were 515,700 job vacancies in the third quarter of 2026, little changed from the previous quarter."
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Finance",
+    "headline": "Stellantis to idle Windsor assembly for six weeks, then two weeks from March 15",
+    "summary": "Stellantis said it will halt production at nine North American plants, including its Windsor assembly plant, to align output with market conditions and cut inventories. The plant, where roughly 6,400 workers build the Chrysler Pacifica and Dodge Charger, will shut for the first six weeks of 2027 and again for two weeks starting March 15.",
+    "context": "Windsor workers, parts suppliers and dealers have a dated production stop to plan around. Unifor said the company indicated downtime beyond January is subject to change.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/windsor/stellantis-production-cuts-2027-windsor-plant-inventory-9.7460659",
+    "evidence": "where roughly 6,400 workers build the Chrysler Pacifica minivan and Dodge Charger"
+  },
+  {
+    "date": "2026-12-14",
+    "category": "Real estate",
+    "headline": "Ontario built 2,529 detached garden suites from 2021 to 2025, MPAC says",
+    "summary": "MPAC told CBC that 2,529 detached residential structures were built in Ontario from 2021 to 2025, more than triple the 739 built from 2016 to 2020. Greater Sudbury ranked fifth, with 64 new units in that period after 46 in the preceding 20 years. The agency linked the rise to Planning Act changes made in 2022.",
+    "context": "Homeowners can add a detached suite without a zoning by-law amendment. MPAC's count shows how many of those buildings went up in Ontario after the 2022 planning changes.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/sudbury/new-granny-suites-growth-ontairo-9.7457467",
+    "evidence": "2,529 detached residential structures were built in Ontario from 2021 to 2025."
+  }
+]
