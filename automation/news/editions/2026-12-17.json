@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-17",
+    "category": "Finance",
+    "headline": "Foreign investors buy $28.8 billion of Canadian securities in October",
+    "summary": "Foreign investors acquired $28.8 billion of Canadian securities in October 2026, led by federal bonds and corporate shares. Canadian investors reduced foreign holdings by $16.9 billion, mainly US shares, for a net inflow of $45.7 billion. Foreign buying totalled $210.2 billion in the first 10 months of 2026, versus $114.3 billion a year earlier.",
+    "context": "Ontario investors and businesses that issue bonds or shares take part in this cross-border flow. October produced a net inflow, with foreign purchases larger than the reduction in foreign holdings.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217a-eng.htm",
+    "evidence": "Foreign investors acquired $28.8 billion of Canadian securities in October 2026, led by purchases of federal government bonds and corporate shares."
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Finance",
+    "headline": "Industrial product prices fall 2.9% in November and are up 8.6% on the year",
+    "summary": "Prices of products manufactured in Canada fell 2.9% in November from a month earlier and were 8.6% higher than a year earlier. Excluding energy and petroleum products, the index fell 1.2% on the month and rose 5.0% on the year. Energy and petroleum products declined 12.0%. Raw materials prices fell 7.2% on the month and rose 14.6% on the year.",
+    "context": "Ontario manufacturers pay these raw-material prices and sell into these product prices. November's drop was led by energy, while both indexes were still higher than a year earlier.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217b-eng.htm",
+    "evidence": "declined 2.9% month over month in November and rose 8.6% year over year"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Real estate",
+    "headline": "Peakhill and Timbercreek put more District REIT rentals into receivership",
+    "summary": "Peakhill Capital and Timbercreek Financial have receiverships over four more properties of Burlington-based District REIT, including three apartment buildings in Toronto. The trust now has 14 properties under receivership and over $120 million in debt.",
+    "context": "The buildings are rentals in Toronto and other Ontario cities. Landlords and lenders in that part of the market can follow how many of the trust's properties are now in receivership.",
+    "source": "STOREYS",
+    "url": "https://storeys.com/timbercreek-peakhill-district-reit-receivership",
+    "evidence": "District REIT now has 14 properties under receivership and over $120 million in debt"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Finance",
+    "headline": "WestJet plans a 4.5 per cent flight cut as Porter holds a $150 million loan",
+    "summary": "WestJet said it will operate 4.5 per cent fewer flights between Jan. 11 and April 24 than a year earlier, equal to 3.3 per cent fewer available seat miles. Ottawa lent a combined $626 million this year to Air Transat, Porter and Flair. Toronto-based Porter obtained $150 million and recorded a net loss of $397 million in 2025.",
+    "context": "Porter is based in Toronto, and the federal loans also include Air Transat. Ontario travellers and competing carriers can follow the planned cut to winter and spring flying.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/westjet-to-cut-flights-citing-fuel-costs-and-government-loans-to-rivals-reuters-exclusive/",
+    "evidence": "reduce the number of flights between Jan. 11 and April 24 by 4.5 per cent relative to last year"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Real estate",
+    "headline": "PBO says a median income would struggle to qualify in Toronto and Hamilton",
+    "summary": "The Parliamentary Budget Office found overall housing affordability unchanged from its last assessment, with prices down only marginally and borrowing capacity steady. In five of the 11 markets studied, including Hamilton and Toronto, a median-income household would have difficulty qualifying for a mortgage on a typical starter home.",
+    "context": "Toronto and Hamilton are among the markets where the budget office says a median income would have trouble qualifying for a starter home. The finding is about who can get a mortgage.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/business/housing-unaffordable-prices-dropping-9.7463053",
+    "evidence": "a median-income household trying to buy a typical starter home would have difficulty even qualifying for a mortgage"
+  },
+  {
+    "date": "2026-12-15",
+    "category": "Finance",
+    "headline": "Ottawa puts $31.5 million toward engineering studies at Sault Ste. Marie's Algoma Steel",
+    "summary": "Industry Minister Melanie Joly announced $31.5 million for engineering studies at Algoma Steel in Sault Ste. Marie. The company plans to upgrade its plate mill and develop a structural beam mill for construction in Canada. Joly linked the work to preserving 1,600 jobs and said a beam mill could produce up to 60 per cent of Canada's steel beams.",
+    "context": "Algoma is Sault Ste. Marie's steelmaker, and the studies are for plate and beams aimed at domestic construction. Ontario fabricators can follow whether the mills move past engineering.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/sudbury/ottawa-engineering-study-algoma-9.7462638",
+    "evidence": "announced $31.5 million in new federal funding today for Sault Ste. Marie's Algoma Steel"
+  }
+]
