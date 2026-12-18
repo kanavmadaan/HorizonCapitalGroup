@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ontario leads single-family and commercial drops as building investment slips",
+    "summary": "Canadian investment in building construction decreased $325.2 million to $23.0 billion in October, though it rose 6.4% year over year. Residential spending fell 2.2% while non-residential edged up 0.3%. Ontario led declines in single-family (-$121.8 million) and commercial (-$16.6 million) builds, while multi-unit (+$43.9 million) gained.",
+    "context": "Ontario developers, contractors and property investors can track how capital is shifting from single-family and commercial projects toward multi-unit and institutional builds.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218b-eng.htm",
+    "evidence": "The total value of investment in building construction decreased $325.2 million"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Ontario retail sales fall 0.9% to $28.4 billion as national sales drop 1.0%",
+    "summary": "Canadian retail sales decreased 1.0% to $74.4 billion in October, down 1.3% in volume, with core retail sales falling 0.7%. Ontario recorded the largest provincial dollar decline at 0.9% to $28.4 billion, and Toronto retail sales fell 0.9%, led by motor vehicle and parts dealers.",
+    "context": "Softening consumer spending across Ontario and Toronto affects cash flow for retail operators, auto-related businesses and commercial retail landlords.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm",
+    "evidence": "The largest provincial decrease in dollar terms was observed in Ontario"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Toronto faces a $1.1-billion 2027 budget shortfall as Chow seeks new revenue tools",
+    "summary": "Mayor Olivia Chow told CBC Toronto the city faces a $1.1-billion budget shortfall heading into 2027, compounded when almost $500 million in annual provincial funding expires in March. She wants permanent provincial revenue powers, such as a sales tax, warning higher tax increases or service cuts are possible.",
+    "context": "Toronto property owners and businesses face potential municipal tax pressure or service changes depending on how the city and province resolve the 2027 funding gap.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/olivia-chow-legacy-revenue-tools-9.7466247",
+    "evidence": "Toronto is facing a $1.1-billion budget shortfall heading into 2027"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Finance",
+    "headline": "OSFI holds big-bank domestic stability buffer at 3% amid borrowing-cost risks",
+    "summary": "Canada's federal banking regulator maintained its domestic stability buffer at 3% for the six largest banks on December 17. OSFI said banks remain well capitalized to support households and businesses, while flagging ongoing risks from household indebtedness, housing imbalances and higher borrowing costs.",
+    "context": "Holding capital requirements steady avoids new regulatory tightening on bank balance sheets, which matters for Ontario borrowers refinancing commercial or residential debt.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/banking-regulator-osfi-maintains-domestic-stability-buffer-at-3/",
+    "evidence": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent."
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Real estate",
+    "headline": "Toronto opens Willow Place, a 59-unit modular affordable seniors' rental building",
+    "summary": "Toronto opened Willow Place on Cummer Avenue on December 17, a three-storey modular building on city-owned land with 59 studio apartments, including 15 accessible units, for seniors exiting homelessness. Rent is geared to income and will not exceed 30% of residents' income.",
+    "context": "The project highlights Toronto's continued use of city-owned land and modular construction to deliver rent-geared-to-income apartments.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/willow-place-opening-toronto-seniors-housing-9.7466282",
+    "evidence": "The building is made up of 59 studio-style apartments, including 15 accessible units"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Finance",
+    "headline": "Federal Building Canada Strong Act receives Royal Assent to speed project permits",
+    "summary": "Bill C-39, the Building Canada Strong Act, received Royal Assent on December 16. Ottawa says the legislation modernizes federal approval processes by reviewing permits concurrently rather than sequentially while strengthening trade corridors, ports and supply chains.",
+    "context": "Faster federal permitting and trade-corridor investments are relevant for Ontario industrial firms, logistics operators and infrastructure contractors planning capital projects.",
+    "source": "Government of Canada",
+    "url": "https://www.canada.ca/en/one-canadian-economy/news/2026/12/building-canada-strong-act-receives-royal-assent.html",
+    "evidence": "Today, Bill C-39, the Building Canada Strong Act received Royal Assent."
+  }
+]
