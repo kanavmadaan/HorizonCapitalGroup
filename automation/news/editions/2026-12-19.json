@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Claridge pitches 165-room hotel and two towers for Ottawa's former Bay site",
+    "summary": "Claridge Homes submitted plans to Ottawa to redevelop the Rideau Street Hudson's Bay building into a 165-room hotel, two residential towers of 16 and 17 storeys with 85 to 95 units, and a 10,000-square foot ballroom, keeping the 1926 to 1929 heritage facade.",
+    "context": "Adaptive reuse of closed department stores shows how Ontario developers are seeking zoning flexibility to turn vacant downtown retail into mixed-use projects.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/ottawa/rideau-street-hudson-s-bay-ottawa-hotel-plans-9.7467276",
+    "evidence": "The hotel would offer 165 rooms while the residential towers would have a total of somewhere between 85 and 95 units"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ontario consults on revoking a 67.4-hectare New Tecumseth zoning order",
+    "summary": "The Ministry of Municipal Affairs and Housing opened consultation until January 17, 2027 on revoking Minister's Zoning Order O. Reg. 166/21, filed March 5, 2021, for 67.4 hectares of residential and neighbourhood commercial land in New Tecumseth.",
+    "context": "Ontario is reviewing stalled zoning orders that show limited progress over 12 months, a signal for landowners and developers holding entitled sites.",
+    "source": "Government of Ontario",
+    "url": "https://ero.ontario.ca/notice/026-1334",
+    "evidence": "The Minister is considering revoking O. Reg. 166/21 due to the lack of demonstrable progress towards implementation."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ottawa puts over $19 million into St. Clair wastewater plant for 5,300 homes",
+    "summary": "Federal funding of more than $19 million through the Build Communities Strong Fund will expand Ontario's Courtright Wastewater Treatment Plant from 6,000 to 15,000 cubic metres per day, with phase one reaching 9,000 to support about 5,300 new homes over 25 years.",
+    "context": "Water and wastewater capacity often gates subdivision approvals in southwestern Ontario, so federal servicing grants can unlock residential, commercial and industrial land.",
+    "source": "Government of Canada",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-the-courtright-wastewater-treatment-plant-expansion.html",
+    "evidence": "announced a federal investment of more than $19 million in the Courtright Wastewater Treatment Plant Expansion"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Tilray agrees to buy Carlsberg's Canadian business for $100 million",
+    "summary": "Tilray Brands announced a $100 million agreement to acquire Carlsberg's Canadian operations, including Ontario brewing and packaging facilities, the Laker and Waterloo brands, and a 20-year Canadian license, with closing expected in the first quarter of 2027.",
+    "context": "Mid-market food and beverage assets with established Ontario production lines continue to draw strategic buyers seeking scale and distribution.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/tilray-buying-carlsbergs-canadian-business-for-100-million/",
+    "evidence": "The cannabis and alcohol company says the acquisition includes Carlsberg's Ontario brewing and packaging operations"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Chorus Aviation to buy Air Tindi and real estate from Clairvest for $149 million",
+    "summary": "Chorus Aviation agreed to acquire Air Tindi and Discovery Mining Services for about $132 million plus Yellowknife aviation real estate for about $17 million from private equity firm Clairvest Group, with the $149 million deal slated to close in early 2027.",
+    "context": "Splitting operating businesses from real estate in a single $149 million exit shows how Canadian private equity sellers structure asset sales for strategic buyers.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/",
+    "evidence": "Chorus will purchase Air Tindi and Discovery Mining Services for about $132 million"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Ottawa expands 25% surtax to non-U.S. imports with Russian steel or aluminum",
+    "summary": "Effective December 17, 2026, Finance Canada extended its 25% tariff to certain non-U.S. steel sheets and aluminum extrusions containing metal melted and poured or smelted and cast in Russia, keeping exemptions for U.S. goods and imports under $5,000.",
+    "context": "Ontario fabricators, builders and industrial buyers sourcing imported steel and aluminum face stricter origin tracking even when goods are processed in third countries.",
+    "source": "Government of Canada",
+    "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
+    "evidence": "Effective December 17, 2026, a 25% tariff will apply to certain steel and aluminum imports"
+  }
+]
