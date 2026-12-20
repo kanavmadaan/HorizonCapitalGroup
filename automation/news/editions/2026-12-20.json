@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-20",
+    "category": "Finance",
+    "headline": "Holiday week brings October Canadian GDP, BoC deliberations and Fiscal Monitor",
+    "summary": "BNN Bloomberg's week-ahead calendar highlights Canada's October monthly real GDP at 8:30 am and the Bank of Canada's Summary of Deliberations at 1:30 pm on Wednesday, Dec. 23, alongside U.S. third-quarter GDP. Ottawa's October Fiscal Monitor follows on Thursday, Dec. 24 before North American markets close early at 1pm ET.",
+    "context": "Monthly GDP, central bank deliberations and federal fiscal updates shape borrowing costs and credit conditions heading into the new year, making pre-holiday liquidity and rate moves worth watching for Ontario owners.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/20/the-week-ahead-canada-us-monthly-gdp/",
+    "evidence": "Wednesday, Dec. 23 8:30 am: CAD Monthly Real GDP (Oct) 1:30 pm: BoC Summary of Deliberations"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ontario consults on a Mississauga MZO for three towers up to 42 storeys",
+    "summary": "Ontario's Ministry of Municipal Affairs and Housing opened a 40-day consultation through January 27, 2027 on a Minister's Zoning Order requested by Edenshaw Queen Developments Limited for 88 Park Street East in Mississauga. The 0.73-hectare site next to Port Credit GO and the Hazel McCallion LRT proposes three buildings up to 135.8 metres.",
+    "context": "Provincial zoning orders near major transit hubs can override local height limits, which stood at 1 to 36 storeys here, signalling where higher-density mixed-use supply and land values may shift in Peel.",
+    "source": "Government of Ontario",
+    "url": "https://ero.ontario.ca/notice/026-1271",
+    "evidence": "The proposed development would include three mixed-use buildings up to a height of 135.8 metres (42 storeys)"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "Waterloo's BlackBerry lifts fiscal 2027 revenue outlook as Q3 profit hits US$19M",
+    "summary": "Waterloo-based BlackBerry Ltd. reported third-quarter profit of US$19 million for the period ended Nov. 30, up from US$13.7 million a year earlier, as revenue rose to US$163.7 million from US$141.8 million. The company raised its full 2027 fiscal year revenue outlook to between US$635 million and US$643 million.",
+    "context": "Stronger earnings and higher revenue guidance from a major Waterloo software employer offer a constructive signal for Ontario's technology sector, commercial leasing demand in the corridor and private business valuations.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/blackberry-reports-us19m-third-quarter-profit-up-from-us137m-last-year/",
+    "evidence": "BlackBerry Ltd. reported a third-quarter profit of US$19 million, up from a profit of US$13.7 million a year earlier."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ottawa cites over 278,000 homes supported in 2026 as loan programs expand",
+    "summary": "Housing, Infrastructure and Communities Canada reported that federal programs enabled or supported over 278,000 homes in 2026. The Apartment Construction Loan Program committed $33.23 billion in loans for more than 86,000 rental homes, while the Affordable Housing Fund committed $15.83 billion toward nearly 62,000 new homes.",
+    "context": "Large federal construction loan commitments directly affect purpose-built rental feasibility, refinancing terms and pipeline competition for Ontario multifamily developers and private real estate investors.",
+    "source": "Government of Canada",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/more-homes-lower-costs-and-stronger-communities-canadas-government-delivers-on-housing-in-2026.html",
+    "evidence": "This year, the government of Canada has enabled or supported over 278,000 homes through investments delivered by Build Canada Homes"
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Finance",
+    "headline": "South Bow to buy PetroChina's 50% stake in Alberta pipeline for $920 million",
+    "summary": "South Bow Corp. agreed to buy out PetroChina's 50 per cent stake in the 460-kilometre Grand Rapids Pipeline System for $920 million, with closing expected in the first quarter of 2027. South Bow expects the deal to add about US$75 million in annualized EBITDA and US$60 million in distributable cash flow while settling ownership disputes.",
+    "context": "Large Canadian midstream buyouts backed by contracts through 2043 illustrate institutional appetite and valuation multiples for contracted cash-flow infrastructure assets across Canadian capital markets.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/south-bow-to-acquire-50-interest-in-alberta-pipeline-from-petrochina/",
+    "evidence": "buy out its partner PetroChina's 50 per cent stake in the Grand Rapids Pipeline System for $920 million."
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Real estate",
+    "headline": "Ottawa commits over $6.9 million to five Ontario community and transit projects",
+    "summary": "Housing, Infrastructure and Communities Canada announced over $6.9 million for five Ontario projects, including $2,923,412 for Chippewas of Nawash community centre upgrades, $2,372,503 for Saugeen First Nation training centre renovations, $1,000,000 for Leamington stormwater infrastructure and transit funding in Alderville and Norfolk County.",
+    "context": "Targeted federal capital grants for municipal stormwater, rural transit and community buildings support local construction contracting and strengthen infrastructure capacity across regional Ontario markets.",
+    "source": "Government of Canada",
+    "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-federal-government-invests-in-community-infrastructure-across-ontario.html",
+    "evidence": "The federal government is investing a total of over $6.9 million in five infrastructure projects across Ontario"
+  }
+]
