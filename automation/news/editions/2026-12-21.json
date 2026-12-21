@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-20",
+    "category": "Real estate",
+    "headline": "Canadian two-bedroom asking rents fall 4.1% in 2026 third quarter while rents paid rise 5.6%",
+    "summary": "Statistics Canada data reported on December 19 shows average asking rents for vacant two-bedroom apartments across Canadian metropolitan areas fell 4.1% year over year to $2,130 a month in the third quarter of 2026, while average rents tenants paid rose 5.6% to $1,710. New rental completions and unsold Toronto condos added supply.",
+    "context": "Ontario landlords face a widening gap between softer vacant-unit asking rents and higher turnover rents, alongside Ontario's 2.1% 2026 cap on annual increases for rent-controlled units.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/20/asking-rents-are-falling-across-canada-but-tenants-are-paying-more-heres-why/",
+    "evidence": "The average asking rent for a vacant two-bedroom apartment across Canada's metropolitan areas fell 4.1 per cent year-over-year to $2,130"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Finance",
+    "headline": "Inbound visits to Canada rise 5.3% year over year in October 2026 as US trips climb",
+    "summary": "Statistics Canada reported 2,489,168 non-resident visitors entered Canada in October 2026, up 5.3% from a year earlier, including 1.9 million US-resident trips, up 6.3%. Canadian-resident return trips rose 3.3% to 3.4 million, the seventh straight annual gain, though seasonally adjusted arrivals and return trips each edged down 0.9% from September.",
+    "context": "Cross-border visitor and return-trip volumes are a direct demand gauge for Ontario hospitality, border retail, and tourism operators entering the winter quarter.",
+    "source": "Statistics Canada",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261221/dq261221a-eng.htm",
+    "evidence": "In October, the number of Canadian-resident return trips from the United States increased 4.8% year over year"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "Finance",
+    "headline": "Ottawa and CDIC reassure depositors on bank protection after cyberattack warnings",
+    "summary": "Finance Minister Francois-Philippe Champagne and Canada Deposit Insurance Corporation president Gina Byrne reassured Canadians over the weekend that eligible bank deposits remain protected if a member institution fails, including after a cyberattack. The statements followed confusion over a CDIC post noting it does not insure fraud or scam losses.",
+    "context": "Ontario business owners managing corporate cash and payroll accounts should distinguish CDIC member-failure coverage from operational cyber and fraud controls.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533",
+    "evidence": "We protect eligible deposits should a member institution become unable to meet its financial obligations, including as a result of a cyberattack."
+  },
+  {
+    "date": "2026-12-19",
+    "category": "Finance",
+    "headline": "Carney defends $477M Brampton Stellantis deal and $207M cash injection without job guarantees",
+    "summary": "Prime Minister Mark Carney defended federal and Ontario funding to keep Stellantis's idled Brampton, Ont. plant under Stellantis ownership after a conditional sale to Roshel in November. The deal includes a $207-million cash injection by year-end and $477 million over three years, with the final 18 months tied to a Unifor deal and production.",
+    "context": "The Brampton plant's future affects Greater Toronto Area automotive suppliers, industrial landlords, and skilled manufacturing employment across Peel Region.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/19/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/",
+    "evidence": "The plan includes a $159-million annual payment from the provincial and federal governments to the automaker for three years, beginning next year."
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Finance",
+    "headline": "Arbitrators dismiss Alberta's $1.6B Keystone XL NAFTA claim against the U.S. government",
+    "summary": "An International Centre for Settlement of Investment Disputes panel dismissed Alberta's $1.6-billion claim for the cancelled Keystone XL pipeline, ruling the project ended after NAFTA expired and CUSMA lacks the same investor-state remedy. Alberta must pay $1.6 million US in U.S. legal fees and nearly $700,000 US in tribunal expenses.",
+    "context": "The ruling underscores narrower investor-state treaty protections under CUSMA for Canadian capital-intensive cross-border infrastructure and energy projects.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/calgary/bakx-kxl-alberta-icsid-keystone-xl-nafta-9.7469859",
+    "evidence": "The Alberta government must now pay the U.S. State Department $1.6 million US in legal fees, in addition to covering nearly $700,000"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Finance",
+    "headline": "Canada's second-warmest fall on record leaves Ontario ski resorts idle ahead of Christmas",
+    "summary": "Lingering warmth after Canada's second-warmest fall in nearly 80 years of records left all 12 lifts idle at Mount St. Louis Moonstone near Barrie, Ont. five days before Christmas, delaying paycheques for almost 600 staff. Statistics Canada data cited in the report puts Canadian ski facility operating revenue at $1.6 billion in 2025.",
+    "context": "Delayed winter openings squeeze peak holiday cash flow for Ontario seasonal operators and have prompted some winter-apparel retailers to mark down coats and boots early.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/2026/12/21/a-tough-christmas-for-workers-at-an-ontario-ski-resort-all-12-lifts-sit-idle/",
+    "evidence": "Canadian ski facilities alone generated $1.6 billion in operating revenue in 2025, according to Statistics Canada"
+  }
+]
