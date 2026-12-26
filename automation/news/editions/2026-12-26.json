@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-26",
+    "category": "Real estate",
+    "headline": "Toronto Mayor Chow leaves above-inflation 2027 property tax hike on table as provincial deal expires",
+    "summary": "Mayor Olivia Chow said raising Toronto property taxes beyond inflation remains possible for the 2027 budget due Feb. 1 as Ontario declines to renew a 3-year, $1.2-billion operating support deal. Premier Doug Ford cited Ontario's $16.9-billion deficit and said no new funds are coming after the March expiry.",
+    "context": "Commercial and residential property owners in Toronto face potential above-inflation property tax increases or transit and municipal service cuts depending on how the city closes its 2027 budget gap.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/politics/toronto-city-hall/2026/12/26/chow-says-higher-property-taxes-possible-for-toronto-in-2027/",
+    "evidence": "will not be renewing a 3-year deal that gave Toronto $1.2 billion in operating support over three years"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Finance",
+    "headline": "Canadians claimed over $460M in federal EV rebates through November while sales stayed at 11% share",
+    "summary": "Transport Canada data shows Canadians claimed more than $460 million across 105,451 electric vehicle rebates through November 2026 under Ottawa's $2.49-billion, five-year program. EVs accounted for 11 per cent of new car sales in 2026 to date, below the scrapped 20 per cent target, with 115 Charger and 25 Pacifica claims.",
+    "context": "Ontario auto dealers, parts suppliers, and commercial fleet buyers face uneven electric vehicle demand as Ottawa extends rebates through 2027 and delays new tailpipe emission standards.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/news/canada/2026/12/26/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag/",
+    "evidence": "Canadians claimed more than $460 million in electric vehicle rebates this year since Ottawa reinstated the subsidy program"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Real estate",
+    "headline": "Bank of Canada rate hikes threaten housing affordability in 2027 as Re/Max projects 4.6% GTA drop",
+    "summary": "Forecasters expect Bank of Canada interest rate hikes and trade uncertainty to pressure housing affordability in 2027. RBC projects another half-percentage-point cumulative rate increase in 2027, while Re/Max forecasts a 4.6 per cent price drop in the Greater Toronto Area despite a 1.1 per cent national average gain.",
+    "context": "Rising mortgage costs and falling GTA home prices directly affect Ontario refinancing budgets, residential development underwriting, and buyer demand heading into 2027.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
+    "evidence": "the Greater Toronto Area is expected to see a 4.6 per cent price drop"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Finance",
+    "headline": "October 0.2% GDP gain shows tariff resilience, but auto wholesale drops 5.3% amid narrow growth",
+    "summary": "Economists said Canada's 0.2 per cent October real GDP climb shows the economy is withstanding U.S. tariffs, but growth remains concentrated in mining, quarrying, and oil and gas extraction. Wholesale trade fell 1.9 per cent and auto-related wholesale trade dropped 5.3 per cent.",
+    "context": "Narrow resource-driven growth leaves Ontario's trade-exposed wholesale, manufacturing, and automotive supply chains vulnerable as U.S. tariff pressure persists.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/24/canadas-economy-appears-to-be-withstanding-us-trade-war-but-at-a-cost-expert/",
+    "evidence": "Wholesale trade was down 1.9 per cent, with wholesale trade related to autos down 5.3 per cent."
+  },
+  {
+    "date": "2026-12-24",
+    "category": "Finance",
+    "headline": "Canadian banks report temporary cash shortages after federal 72-hour emergency preparedness notice",
+    "summary": "Some Canadians encountered withdrawal limits and temporary bank and ATM cash shortages after Ottawa reminded households to keep 72 hours of cash on hand for potential digital disruptions. Desjardins confirmed higher cash demand in Quebec, while experts said restocking typically takes under 24 hours in large centres.",
+    "context": "Ontario retailers, cash-intensive small businesses, and depositors should plan ahead for large cash withdrawals during seasonal demand spikes and heightened cyberattack concern.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
+    "evidence": "Some Canadians have had trouble withdrawing cash from their banks this week after the federal government advised people"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Real estate",
+    "headline": "Hamilton's $3.4B, 14-kilometre LRT enters 2027 in 18-to-24-month development and utility phase",
+    "summary": "Metrolinx confirmed Hamilton's $3.4-billion, 14-kilometre LRT project will spend much of 2027 in an 18-to-24-month alliance development phase led by Aecon Infrastructure's Hamilton Transit Alliance. Crews are conducting underground utility checks, demolition, and environmental work ahead of major construction.",
+    "context": "Commercial landlords, developers, and corridor businesses in Hamilton face extended utility and traffic disruptions through 2027 before major LRT track construction begins.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/hamilton/hamilton-lrt-work-2027-9.7467670",
+    "evidence": "The development phase is expected to last 18 to 24 months, with major construction to follow."
+  }
+]
