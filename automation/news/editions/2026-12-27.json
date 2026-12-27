@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-26",
+    "category": "Real estate",
+    "headline": "Seven Ontario data-centre moratoriums test provincial AI plans as Mississauga faces a tribunal fight",
+    "summary": "Canadian Press reported on Dec. 26 that seven moratoriums have made data centres one of Ontario's major political flashpoints. Mississauga is set to defend its pause against a U.S. real estate firm and a Toronto investment firm, with a first hearing next month. IESO's draft 2027 forecast says big data centres could draw 179 megawatts next year.",
+    "context": "Ontario industrial landowners, municipalities and power users are watching whether local pauses and a Mississauga tribunal case will slow large data-centre siting and related electricity demand.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/toronto/local-moratoriums-testing-data-centre-push-9.7475026",
+    "evidence": "Mississauga is set to defend its moratorium against a challenge by a U.S. real estate giant"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Real estate",
+    "headline": "St. Catharines reviews a 10-home plan beside historic Rodman Hall after neighbour objections",
+    "summary": "CBC reported on Dec. 26 that a proposal to build 10 condominium homes next to historic Rodman Hall in St. Catharines is moving through city planning. The plan would keep the mansion, add a 15-room annex that would raise rehab rooms from 13 to 28, and require rezoning part of the 2.88-hectare site from natural areas to low-density residential.",
+    "context": "Niagara developers and nearby owners are following how heritage rules and infill housing interact on a designated St. Catharines property that still needs a public meeting.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/hamilton/rodman-hall-historic-site-proposal-new-homes-9.7473681",
+    "evidence": "A proposal to build 10 condominium homes next to historic Rodman Hall in St. Catharines, Ont."
+  },
+  {
+    "date": "2026-12-26",
+    "category": "Finance",
+    "headline": "Rogers warns some Ontario internet and TV customers that account details may have been accessed",
+    "summary": "Rogers said on Dec. 26 that a third party accessed an internal system used by staff serving internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador. Names, addresses, emails, phone numbers and account numbers may have been exposed. Financial data, dates of birth and passwords were not. Rogers found the incident on Dec. 20.",
+    "context": "Ontario businesses and households that use Rogers internet or TV services may need to watch for phishing that uses exposed account details.",
+    "source": "CBC",
+    "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
+    "evidence": "The third party potentially gained access to names, addresses, emails, phone numbers and account numbers"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Finance",
+    "headline": "Ottawa's up to $1.6-billion Cohere investment draws questions over the stake and deal terms",
+    "summary": "Canadian Press reported on Dec. 27 that critics are questioning Ottawa's planned investment of up to $1.6 billion in Cohere. Public commitments include at least 1,000 jobs, at least $1.7 billion for computing infrastructure, and a Canadian headquarters. AI Minister Evan Solomon said deal details stay confidential because financing is not closed.",
+    "context": "Ontario technology firms and private investors are watching how a large federal equity stake in a Canadian AI company is structured and disclosed.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags",
+    "evidence": "creating at least 1,000 jobs, committing at least $1.7 billion to building computing infrastructure"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Finance",
+    "headline": "Retail Council finds 20 per cent of Canadians still call Boxing Day the top holiday shopping day",
+    "summary": "CP24 reported that the Retail Council of Canada found 20 per cent of Canadians still name Boxing Day as the top holiday shopping day, versus 52 per cent for Black Friday. Store owners cited mild Ontario weather as a factor in foot traffic. A retail adviser said about 90 per cent of Canadians have focused on budget discipline for three years.",
+    "context": "Ontario retailers and mall landlords can use Boxing Day traffic and discounting patterns as a read on holiday cash flow heading into year-end.",
+    "source": "CP24",
+    "url": "https://www.cp24.com/news/money/2026/12/27/is-boxing-day-still-a-big-deal-for-shoppers",
+    "evidence": "20 per cent of Canadians still name Boxing Day as the top shopping day of the holiday season"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "Finance",
+    "headline": "Pacific Link partners plan a January filing as Canada's energy sector maps 2027 project milestones",
+    "summary": "Canadian Press reported on Dec. 27 that Pacific Link partners aim to submit their proposal to the federal major projects office in January. The proposed pipeline is estimated at $35.2 billion to $47.3 billion. Trans Mountain is seeking to expand capacity to 1.19 million barrels a day from 980,000, with regulator hearings set for January.",
+    "context": "Ontario manufacturers, fuel users and investors follow western pipeline and export timelines because they affect Canadian energy supply, prices and capital spending.",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch",
+    "evidence": "The Pacific Link partners aim to submit their proposal to the federal major projects office in January"
+  }
+]
